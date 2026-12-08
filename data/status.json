@@ -1,20 +1,62 @@
 {
-  "publishedAt": "2026-12-08T13:48:28.181Z",
-  "sourceGeneratedAt": "2026-12-08T13:47:53.527Z",
-  "priceValidUntil": "2026-12-09T13:47:53.527Z",
+  "publishedAt": "2026-12-08T14:54:00.349Z",
+  "sourceGeneratedAt": "2026-12-08T14:31:16.710Z",
+  "priceValidUntil": "2026-12-09T14:31:16.710Z",
   "reason": "fresh",
-  "activeCount": 5,
-  "archivedCount": 9,
+  "activeCount": 764,
+  "archivedCount": 15,
   "metaImportVerified": false,
+  "inventoryMode": true,
+  "coverage": [
+    {
+      "segmentId": "alla",
+      "duration": "all",
+      "pages": 65,
+      "rawCount": 645,
+      "uniqueCount": 645,
+      "duplicates": 0,
+      "complete": true,
+      "terminalPageCount": 5
+    },
+    {
+      "segmentId": "kortresa",
+      "duration": "2-6",
+      "pages": 44,
+      "rawCount": 433,
+      "uniqueCount": 433,
+      "duplicates": 0,
+      "complete": true,
+      "terminalPageCount": 3
+    },
+    {
+      "segmentId": "paketresa",
+      "duration": "6-17",
+      "pages": 34,
+      "rawCount": 338,
+      "uniqueCount": 338,
+      "duplicates": 0,
+      "complete": true,
+      "terminalPageCount": 8
+    }
+  ],
+  "hotelCount": 645,
+  "imageUnavailableCount": 1,
+  "warnings": [
+    {
+      "id": "ticket_offer_25810942815",
+      "name": "Lemon & Soul Las Palmas – Las Palmas, Gran Canaria, Kanarieöarna, Spanien",
+      "reason": "Ingen godkänd bild i hotellets publika bildgalleri (20 adresser kontrollerade)."
+    }
+  ],
   "files": {
     "meta-destinations.csv": {
-      "sha256": "4694d29a8c44be089ea3a470f09404466d02e3c249fb5b8ff1eba87d08b34882"
+      "sha256": "a2e3a508d0257228da4c96fb5f842ce2c749d5d746c3739a9e9c3ab5ad14a8e9"
     },
     "meta-ticket-kortresa.csv": {
-      "sha256": "9717b9aef71573737e82b9726082be48e19f7f178c77e2d19635088121459464"
+      "sha256": "1d7660aabb53a2d571156a097150561021c4e4f356de9bc3444abdd23fa82f2b"
     },
     "meta-ticket-paketresa.csv": {
-      "sha256": "29fb1d56f20c7acee2a845610ec38382b7bede30abb4f9fbba5215fbb4c43e91"
+      "sha256": "58b7ae5f0f1dcf34997b69f74accd9d50c387529403e689ff85b9964fa2ef7c4"
     }
   }
 }
