@@ -1,0 +1,704 @@
+{
+  "generatedAt": "2026-12-08T12:55:04.984Z",
+  "priceIncluded": true,
+  "items": [
+    {
+      "row": {
+        "destination_id": "ticket_se_destination_gdansk_kortresa",
+        "name": "Gdansk",
+        "description": "Tickets egna flyg + hotell-paket till Gdansk, 2–6 dagar. Frånpris per vuxen när två vuxna reser tillsammans.",
+        "url": "https://www.ticket.se/charter/?duration=2-6&sortField=PRICE&intcmp=a2023-06.bse.cflight_weekendpaket.dme.egeneric.f1.ggeneric&suppliers=TICKET&destinations=Gdansk%2C+Polen",
+        "type": "city",
+        "address.city": "Gdansk",
+        "address.region": "Pomeranian",
+        "address.postal_code": "80-830",
+        "address.country": "Poland",
+        "image[0].url": "https://www.ticket.se/dam/jcr:5cea875f-f7ef-41b0-8007-6d1cc645b608/trips-polen-gdansk.fe308ba5e90bdbf886027270290464c0.jpg",
+        "status": "active",
+        "custom_label_0": "ticket_egna_flyg_hotell",
+        "price": "957.50 SEK",
+        "custom_label_1": "kortresa",
+        "custom_label_2": "pris_per_vuxen_2_vuxna"
+      },
+      "source": {
+        "url": "https://www.ticket.se/resor/polen/gdansk",
+        "name": "Gdansk",
+        "country": "Polen",
+        "image": "https://www.ticket.se/dam/jcr:5cea875f-f7ef-41b0-8007-6d1cc645b608/trips-polen-gdansk.fe308ba5e90bdbf886027270290464c0.jpg",
+        "checkedAt": "2026-12-08T12:55:04.984Z"
+      },
+      "geoNote": "Geografisk referens för Gdansks stadskärna.",
+      "geoSource": "https://www.gdansk.pl/PKGM/kontakt",
+      "image": {
+        "width": 1920,
+        "height": 560,
+        "type": "jpg",
+        "bytes": 338118,
+        "sha256": "8f26333c4da862cad5d9a2aebbc527b6c7a9d58860dd4b466ee450f3dd5e3f5f"
+      },
+      "pricing": {
+        "segmentId": "kortresa",
+        "segmentName": "Kortresor",
+        "durationRange": "2-6",
+        "searchUrl": "https://www.ticket.se/charter/?duration=2-6&sortField=PRICE&intcmp=a2023-06.bse.cflight_weekendpaket.dme.egeneric.f1.ggeneric&suppliers=TICKET&destinations=Gdansk%2C+Polen",
+        "availability": "available",
+        "offer": {
+          "id": "25810918687",
+          "hotelId": "153704",
+          "hotelName": "Fama Residence",
+          "destinationName": "Gdansk, Polen",
+          "departureName": "Stockholm Arlanda",
+          "departureCode": "ARN",
+          "departureDate": "2027-03-08",
+          "returnDate": "2027-03-10",
+          "duration": 2,
+          "roomType": "Dubbelsäng ECONOMY, Inga måltider",
+          "pricePerAdult": 957.5,
+          "currency": "SEK",
+          "adults": 2,
+          "children": 0,
+          "supplier": "TICKET",
+          "productType": "PACKAGE",
+          "witnessUrl": "https://www.ticket.se/charter/hotell/153704?departures=Stockholm+Arlanda&earliestDeparture=2027-03-08&duration=2-2&offerId=25810918687",
+          "inspectedOffers": 10
+        }
+      }
+    },
+    {
+      "row": {
+        "destination_id": "ticket_se_destination_gdansk_paketresa",
+        "name": "Gdansk",
+        "description": "Tickets egna flyg + hotell-paket till Gdansk, 6–17 dagar. Frånpris per vuxen när två vuxna reser tillsammans.",
+        "url": "https://www.ticket.se/charter/?duration=6-17&sortField=PRICE&intcmp=a2023-06.bse.ccharter_billigast-just-nu.dme&suppliers=TICKET&destinations=Gdansk%2C+Polen",
+        "type": "city",
+        "address.city": "Gdansk",
+        "address.region": "Pomeranian",
+        "address.postal_code": "80-830",
+        "address.country": "Poland",
+        "image[0].url": "https://www.ticket.se/dam/jcr:5cea875f-f7ef-41b0-8007-6d1cc645b608/trips-polen-gdansk.fe308ba5e90bdbf886027270290464c0.jpg",
+        "status": "archived",
+        "custom_label_0": "ticket_egna_flyg_hotell",
+        "price": "",
+        "custom_label_1": "paketresa",
+        "custom_label_2": "pris_per_vuxen_2_vuxna"
+      },
+      "source": {
+        "url": "https://www.ticket.se/resor/polen/gdansk",
+        "name": "Gdansk",
+        "country": "Polen",
+        "image": "https://www.ticket.se/dam/jcr:5cea875f-f7ef-41b0-8007-6d1cc645b608/trips-polen-gdansk.fe308ba5e90bdbf886027270290464c0.jpg",
+        "checkedAt": "2026-12-08T12:55:04.984Z"
+      },
+      "geoNote": "Geografisk referens för Gdansks stadskärna.",
+      "geoSource": "https://www.gdansk.pl/PKGM/kontakt",
+      "image": {
+        "width": 1920,
+        "height": 560,
+        "type": "jpg",
+        "bytes": 338118,
+        "sha256": "8f26333c4da862cad5d9a2aebbc527b6c7a9d58860dd4b466ee450f3dd5e3f5f"
+      },
+      "pricing": {
+        "segmentId": "paketresa",
+        "segmentName": "Paketresor",
+        "durationRange": "6-17",
+        "searchUrl": "https://www.ticket.se/charter/?duration=6-17&sortField=PRICE&intcmp=a2023-06.bse.ccharter_billigast-just-nu.dme&suppliers=TICKET&destinations=Gdansk%2C+Polen",
+        "availability": "no_matching_packages",
+        "offer": null
+      }
+    },
+    {
+      "row": {
+        "destination_id": "ticket_se_destination_alicante_kortresa",
+        "name": "Alicante",
+        "description": "Tickets egna flyg + hotell-paket till Alicante, 2–6 dagar. Frånpris per vuxen när två vuxna reser tillsammans.",
+        "url": "https://www.ticket.se/charter/?duration=2-6&sortField=PRICE&intcmp=a2023-06.bse.cflight_weekendpaket.dme.egeneric.f1.ggeneric&suppliers=TICKET&destinations=Alicante%2C+Costa+Blanca%2C+Spanien",
+        "type": "city",
+        "address.city": "Alicante",
+        "address.region": "Valencian Community",
+        "address.postal_code": "03001",
+        "address.country": "Spain",
+        "image[0].url": "https://www.ticket.se/dam/jcr:3c4aa33d-8f68-436d-b78b-94a266488380/trips-spanien-alicante.bd5c68a3e4e50eefb41691a36e1fd7f9.jpg",
+        "status": "archived",
+        "custom_label_0": "ticket_egna_flyg_hotell",
+        "price": "",
+        "custom_label_1": "kortresa",
+        "custom_label_2": "pris_per_vuxen_2_vuxna"
+      },
+      "source": {
+        "url": "https://www.ticket.se/resor/spanien/alicante",
+        "name": "Alicante",
+        "country": "Spanien",
+        "image": "https://www.ticket.se/dam/jcr:3c4aa33d-8f68-436d-b78b-94a266488380/trips-spanien-alicante.bd5c68a3e4e50eefb41691a36e1fd7f9.jpg",
+        "checkedAt": "2026-12-08T12:55:04.984Z"
+      },
+      "geoNote": "Geografisk referens för centrala Alicante. Paketsökningen använder Tickets fullständiga ortnamn Alicante, Costa Blanca, Spanien.",
+      "geoSource": "https://www.alicante.es/es/equipamientos/oficina-informacion-turistica-puerto-alicante",
+      "image": {
+        "width": 1920,
+        "height": 560,
+        "type": "jpg",
+        "bytes": 420184,
+        "sha256": "c72c5a0e18bf9c4be9897f1940466e7af20284f9e1b738722e09835a29854af2"
+      },
+      "pricing": {
+        "segmentId": "kortresa",
+        "segmentName": "Kortresor",
+        "durationRange": "2-6",
+        "searchUrl": "https://www.ticket.se/charter/?duration=2-6&sortField=PRICE&intcmp=a2023-06.bse.cflight_weekendpaket.dme.egeneric.f1.ggeneric&suppliers=TICKET&destinations=Alicante%2C+Costa+Blanca%2C+Spanien",
+        "availability": "no_matching_packages",
+        "offer": null
+      }
+    },
+    {
+      "row": {
+        "destination_id": "ticket_se_destination_alicante_paketresa",
+        "name": "Alicante",
+        "description": "Tickets egna flyg + hotell-paket till Alicante, 6–17 dagar. Frånpris per vuxen när två vuxna reser tillsammans.",
+        "url": "https://www.ticket.se/charter/?duration=6-17&sortField=PRICE&intcmp=a2023-06.bse.ccharter_billigast-just-nu.dme&suppliers=TICKET&destinations=Alicante%2C+Costa+Blanca%2C+Spanien",
+        "type": "city",
+        "address.city": "Alicante",
+        "address.region": "Valencian Community",
+        "address.postal_code": "03001",
+        "address.country": "Spain",
+        "image[0].url": "https://www.ticket.se/dam/jcr:3c4aa33d-8f68-436d-b78b-94a266488380/trips-spanien-alicante.bd5c68a3e4e50eefb41691a36e1fd7f9.jpg",
+        "status": "active",
+        "custom_label_0": "ticket_egna_flyg_hotell",
+        "price": "2614.50 SEK",
+        "custom_label_1": "paketresa",
+        "custom_label_2": "pris_per_vuxen_2_vuxna"
+      },
+      "source": {
+        "url": "https://www.ticket.se/resor/spanien/alicante",
+        "name": "Alicante",
+        "country": "Spanien",
+        "image": "https://www.ticket.se/dam/jcr:3c4aa33d-8f68-436d-b78b-94a266488380/trips-spanien-alicante.bd5c68a3e4e50eefb41691a36e1fd7f9.jpg",
+        "checkedAt": "2026-12-08T12:55:04.984Z"
+      },
+      "geoNote": "Geografisk referens för centrala Alicante. Paketsökningen använder Tickets fullständiga ortnamn Alicante, Costa Blanca, Spanien.",
+      "geoSource": "https://www.alicante.es/es/equipamientos/oficina-informacion-turistica-puerto-alicante",
+      "image": {
+        "width": 1920,
+        "height": 560,
+        "type": "jpg",
+        "bytes": 420184,
+        "sha256": "c72c5a0e18bf9c4be9897f1940466e7af20284f9e1b738722e09835a29854af2"
+      },
+      "pricing": {
+        "segmentId": "paketresa",
+        "segmentName": "Paketresor",
+        "durationRange": "6-17",
+        "searchUrl": "https://www.ticket.se/charter/?duration=6-17&sortField=PRICE&intcmp=a2023-06.bse.ccharter_billigast-just-nu.dme&suppliers=TICKET&destinations=Alicante%2C+Costa+Blanca%2C+Spanien",
+        "availability": "available",
+        "offer": {
+          "id": "25810940653",
+          "hotelId": "152949",
+          "hotelName": "Hotel Albahia",
+          "destinationName": "Alicante, Costa Blanca, Spanien",
+          "departureName": "Göteborg Landvetter",
+          "departureCode": "GOT",
+          "departureDate": "2027-02-02",
+          "returnDate": "2027-02-09",
+          "duration": 7,
+          "roomType": "Double, Inga måltider",
+          "pricePerAdult": 2614.5,
+          "currency": "SEK",
+          "adults": 2,
+          "children": 0,
+          "supplier": "TICKET",
+          "productType": "PACKAGE",
+          "witnessUrl": "https://www.ticket.se/charter/hotell/152949?departures=G%C3%B6teborg+Landvetter&earliestDeparture=2027-02-02&duration=7-7&offerId=25810940653",
+          "inspectedOffers": 7
+        }
+      }
+    },
+    {
+      "row": {
+        "destination_id": "ticket_se_destination_mallorca_kortresa",
+        "name": "Mallorca",
+        "description": "Tickets egna flyg + hotell-paket till Mallorca, 2–6 dagar. Frånpris per vuxen när två vuxna reser tillsammans.",
+        "url": "https://www.ticket.se/charter/?duration=2-6&sortField=PRICE&intcmp=a2023-06.bse.cflight_weekendpaket.dme.egeneric.f1.ggeneric&suppliers=TICKET&destinations=Mallorca%2C+Spanien",
+        "type": "beach",
+        "address.city": "Palma",
+        "address.region": "Illes Balears",
+        "address.postal_code": "07001",
+        "address.country": "Spain",
+        "image[0].url": "https://www.ticket.se/dam/jcr:53d3d3b6-8ce7-43c0-abf7-83be21f81b7c/trips-spanien-mallorca.a68cbe9e930a389bcdb688a00f8c6c57.jpg",
+        "status": "active",
+        "custom_label_0": "ticket_egna_flyg_hotell",
+        "price": "2697.50 SEK",
+        "custom_label_1": "kortresa",
+        "custom_label_2": "pris_per_vuxen_2_vuxna"
+      },
+      "source": {
+        "url": "https://www.ticket.se/resor/spanien/mallorca",
+        "name": "Mallorca",
+        "country": "Spanien",
+        "image": "https://www.ticket.se/dam/jcr:53d3d3b6-8ce7-43c0-abf7-83be21f81b7c/trips-spanien-mallorca.a68cbe9e930a389bcdb688a00f8c6c57.jpg",
+        "checkedAt": "2026-12-08T12:55:04.984Z"
+      },
+      "geoNote": "Palma används som geografisk referensort för ön Mallorca.",
+      "geoSource": "https://kovri.es/cp/07001/",
+      "image": {
+        "width": 1920,
+        "height": 560,
+        "type": "jpg",
+        "bytes": 360108,
+        "sha256": "40e79bb88b8d86aa028f83b6e3de5a6db7ee7620f6658f708d3b52c0f7b78369"
+      },
+      "pricing": {
+        "segmentId": "kortresa",
+        "segmentName": "Kortresor",
+        "durationRange": "2-6",
+        "searchUrl": "https://www.ticket.se/charter/?duration=2-6&sortField=PRICE&intcmp=a2023-06.bse.cflight_weekendpaket.dme.egeneric.f1.ggeneric&suppliers=TICKET&destinations=Mallorca%2C+Spanien",
+        "availability": "available",
+        "offer": {
+          "id": "25810935250",
+          "hotelId": "138181",
+          "hotelName": "Don Miguel Playa Hotel",
+          "destinationName": "Playa de Palma, Mallorca, Spanien",
+          "departureName": "Stockholm Arlanda",
+          "departureCode": "ARN",
+          "departureDate": "2027-03-15",
+          "returnDate": "2027-03-20",
+          "duration": 5,
+          "roomType": "Double Standard Rum, Inga måltider",
+          "pricePerAdult": 2697.5,
+          "currency": "SEK",
+          "adults": 2,
+          "children": 0,
+          "supplier": "TICKET",
+          "productType": "PACKAGE",
+          "witnessUrl": "https://www.ticket.se/charter/hotell/138181?departures=Stockholm+Arlanda&earliestDeparture=2027-03-15&duration=5-5&offerId=25810935250",
+          "inspectedOffers": 10
+        }
+      }
+    },
+    {
+      "row": {
+        "destination_id": "ticket_se_destination_mallorca_paketresa",
+        "name": "Mallorca",
+        "description": "Tickets egna flyg + hotell-paket till Mallorca, 6–17 dagar. Frånpris per vuxen när två vuxna reser tillsammans.",
+        "url": "https://www.ticket.se/charter/?duration=6-17&sortField=PRICE&intcmp=a2023-06.bse.ccharter_billigast-just-nu.dme&suppliers=TICKET&destinations=Mallorca%2C+Spanien",
+        "type": "beach",
+        "address.city": "Palma",
+        "address.region": "Illes Balears",
+        "address.postal_code": "07001",
+        "address.country": "Spain",
+        "image[0].url": "https://www.ticket.se/dam/jcr:53d3d3b6-8ce7-43c0-abf7-83be21f81b7c/trips-spanien-mallorca.a68cbe9e930a389bcdb688a00f8c6c57.jpg",
+        "status": "active",
+        "custom_label_0": "ticket_egna_flyg_hotell",
+        "price": "3063.00 SEK",
+        "custom_label_1": "paketresa",
+        "custom_label_2": "pris_per_vuxen_2_vuxna"
+      },
+      "source": {
+        "url": "https://www.ticket.se/resor/spanien/mallorca",
+        "name": "Mallorca",
+        "country": "Spanien",
+        "image": "https://www.ticket.se/dam/jcr:53d3d3b6-8ce7-43c0-abf7-83be21f81b7c/trips-spanien-mallorca.a68cbe9e930a389bcdb688a00f8c6c57.jpg",
+        "checkedAt": "2026-12-08T12:55:04.984Z"
+      },
+      "geoNote": "Palma används som geografisk referensort för ön Mallorca.",
+      "geoSource": "https://kovri.es/cp/07001/",
+      "image": {
+        "width": 1920,
+        "height": 560,
+        "type": "jpg",
+        "bytes": 360108,
+        "sha256": "40e79bb88b8d86aa028f83b6e3de5a6db7ee7620f6658f708d3b52c0f7b78369"
+      },
+      "pricing": {
+        "segmentId": "paketresa",
+        "segmentName": "Paketresor",
+        "durationRange": "6-17",
+        "searchUrl": "https://www.ticket.se/charter/?duration=6-17&sortField=PRICE&intcmp=a2023-06.bse.ccharter_billigast-just-nu.dme&suppliers=TICKET&destinations=Mallorca%2C+Spanien",
+        "availability": "available",
+        "offer": {
+          "id": "25810940719",
+          "hotelId": "138181",
+          "hotelName": "Don Miguel Playa Hotel",
+          "destinationName": "Playa de Palma, Mallorca, Spanien",
+          "departureName": "Stockholm Arlanda",
+          "departureCode": "ARN",
+          "departureDate": "2027-03-15",
+          "returnDate": "2027-03-22",
+          "duration": 7,
+          "roomType": "Double Standard Rum, Inga måltider",
+          "pricePerAdult": 3063,
+          "currency": "SEK",
+          "adults": 2,
+          "children": 0,
+          "supplier": "TICKET",
+          "productType": "PACKAGE",
+          "witnessUrl": "https://www.ticket.se/charter/hotell/138181?departures=Stockholm+Arlanda&earliestDeparture=2027-03-15&duration=7-7&offerId=25810940719",
+          "inspectedOffers": 10
+        }
+      }
+    },
+    {
+      "row": {
+        "destination_id": "ticket_se_destination_rhodos_kortresa",
+        "name": "Rhodos",
+        "description": "Tickets egna flyg + hotell-paket till Rhodos, 2–6 dagar. Frånpris per vuxen när två vuxna reser tillsammans.",
+        "url": "https://www.ticket.se/charter/?duration=2-6&sortField=PRICE&intcmp=a2023-06.bse.cflight_weekendpaket.dme.egeneric.f1.ggeneric&suppliers=TICKET&destinations=Rhodos%2C+Grekland",
+        "type": "beach",
+        "address.city": "Rhodes",
+        "address.region": "South Aegean",
+        "address.postal_code": "85100",
+        "address.country": "Greece",
+        "image[0].url": "https://www.ticket.se/dam/jcr:446d3ce1-eb60-4cfe-afbf-e93395c12e24/trips-grekland.2024-02-09-09-22-16.jpg",
+        "status": "archived",
+        "custom_label_0": "ticket_egna_flyg_hotell",
+        "price": "",
+        "custom_label_1": "kortresa",
+        "custom_label_2": "pris_per_vuxen_2_vuxna"
+      },
+      "source": {
+        "url": "https://www.ticket.se/resor/grekland/rhodos",
+        "name": "Rhodos",
+        "country": "Grekland",
+        "image": "https://www.ticket.se/dam/jcr:446d3ce1-eb60-4cfe-afbf-e93395c12e24/trips-grekland.2024-02-09-09-22-16.jpg",
+        "checkedAt": "2026-12-08T12:55:04.984Z"
+      },
+      "geoNote": "Rhodos stad används som geografisk referensort för ön. Ticket använder en Greklandsbanner även på denna destinationssida.",
+      "geoSource": "https://en.wikipedia.org/wiki/Rhodes",
+      "image": {
+        "width": 1920,
+        "height": 560,
+        "type": "jpg",
+        "bytes": 233189,
+        "sha256": "98e8107ed874bb63d4bb7c5930d131bf0786115055b81ae61d8f9a9a5490435f"
+      },
+      "pricing": {
+        "segmentId": "kortresa",
+        "segmentName": "Kortresor",
+        "durationRange": "2-6",
+        "searchUrl": "https://www.ticket.se/charter/?duration=2-6&sortField=PRICE&intcmp=a2023-06.bse.cflight_weekendpaket.dme.egeneric.f1.ggeneric&suppliers=TICKET&destinations=Rhodos%2C+Grekland",
+        "availability": "no_matching_packages",
+        "offer": null
+      }
+    },
+    {
+      "row": {
+        "destination_id": "ticket_se_destination_rhodos_paketresa",
+        "name": "Rhodos",
+        "description": "Tickets egna flyg + hotell-paket till Rhodos, 6–17 dagar. Frånpris per vuxen när två vuxna reser tillsammans.",
+        "url": "https://www.ticket.se/charter/?duration=6-17&sortField=PRICE&intcmp=a2023-06.bse.ccharter_billigast-just-nu.dme&suppliers=TICKET&destinations=Rhodos%2C+Grekland",
+        "type": "beach",
+        "address.city": "Rhodes",
+        "address.region": "South Aegean",
+        "address.postal_code": "85100",
+        "address.country": "Greece",
+        "image[0].url": "https://www.ticket.se/dam/jcr:446d3ce1-eb60-4cfe-afbf-e93395c12e24/trips-grekland.2024-02-09-09-22-16.jpg",
+        "status": "archived",
+        "custom_label_0": "ticket_egna_flyg_hotell",
+        "price": "",
+        "custom_label_1": "paketresa",
+        "custom_label_2": "pris_per_vuxen_2_vuxna"
+      },
+      "source": {
+        "url": "https://www.ticket.se/resor/grekland/rhodos",
+        "name": "Rhodos",
+        "country": "Grekland",
+        "image": "https://www.ticket.se/dam/jcr:446d3ce1-eb60-4cfe-afbf-e93395c12e24/trips-grekland.2024-02-09-09-22-16.jpg",
+        "checkedAt": "2026-12-08T12:55:04.984Z"
+      },
+      "geoNote": "Rhodos stad används som geografisk referensort för ön. Ticket använder en Greklandsbanner även på denna destinationssida.",
+      "geoSource": "https://en.wikipedia.org/wiki/Rhodes",
+      "image": {
+        "width": 1920,
+        "height": 560,
+        "type": "jpg",
+        "bytes": 233189,
+        "sha256": "98e8107ed874bb63d4bb7c5930d131bf0786115055b81ae61d8f9a9a5490435f"
+      },
+      "pricing": {
+        "segmentId": "paketresa",
+        "segmentName": "Paketresor",
+        "durationRange": "6-17",
+        "searchUrl": "https://www.ticket.se/charter/?duration=6-17&sortField=PRICE&intcmp=a2023-06.bse.ccharter_billigast-just-nu.dme&suppliers=TICKET&destinations=Rhodos%2C+Grekland",
+        "availability": "no_matching_packages",
+        "offer": null
+      }
+    },
+    {
+      "row": {
+        "destination_id": "ticket_se_destination_kreta_kortresa",
+        "name": "Kreta",
+        "description": "Tickets egna flyg + hotell-paket till Kreta, 2–6 dagar. Frånpris per vuxen när två vuxna reser tillsammans.",
+        "url": "https://www.ticket.se/charter/?duration=2-6&sortField=PRICE&intcmp=a2023-06.bse.cflight_weekendpaket.dme.egeneric.f1.ggeneric&suppliers=TICKET&destinations=Kreta%2C+Grekland",
+        "type": "beach",
+        "address.city": "Heraklion",
+        "address.region": "Crete",
+        "address.postal_code": "71201",
+        "address.country": "Greece",
+        "image[0].url": "https://www.ticket.se/dam/jcr:88b6205d-17ba-4c3a-b8f0-3c13984e2736/trips-grekland-kreta.90e8099ecbe861dd0ea62c7b6de827ea.jpg",
+        "status": "archived",
+        "custom_label_0": "ticket_egna_flyg_hotell",
+        "price": "",
+        "custom_label_1": "kortresa",
+        "custom_label_2": "pris_per_vuxen_2_vuxna"
+      },
+      "source": {
+        "url": "https://www.ticket.se/resor/grekland/kreta",
+        "name": "Kreta",
+        "country": "Grekland",
+        "image": "https://www.ticket.se/dam/jcr:88b6205d-17ba-4c3a-b8f0-3c13984e2736/trips-grekland-kreta.90e8099ecbe861dd0ea62c7b6de827ea.jpg",
+        "checkedAt": "2026-12-08T12:55:04.984Z"
+      },
+      "geoNote": "Heraklion används som geografisk referensort för ön Kreta.",
+      "geoSource": "https://www.apdkritis.gov.gr/el/node/2814",
+      "image": {
+        "width": 1920,
+        "height": 560,
+        "type": "jpg",
+        "bytes": 370820,
+        "sha256": "2cb0e730e6419053fe86296633290df0e98d56ac1907123aa30f06462c6cb49c"
+      },
+      "pricing": {
+        "segmentId": "kortresa",
+        "segmentName": "Kortresor",
+        "durationRange": "2-6",
+        "searchUrl": "https://www.ticket.se/charter/?duration=2-6&sortField=PRICE&intcmp=a2023-06.bse.cflight_weekendpaket.dme.egeneric.f1.ggeneric&suppliers=TICKET&destinations=Kreta%2C+Grekland",
+        "availability": "no_matching_packages",
+        "offer": null
+      }
+    },
+    {
+      "row": {
+        "destination_id": "ticket_se_destination_kreta_paketresa",
+        "name": "Kreta",
+        "description": "Tickets egna flyg + hotell-paket till Kreta, 6–17 dagar. Frånpris per vuxen när två vuxna reser tillsammans.",
+        "url": "https://www.ticket.se/charter/?duration=6-17&sortField=PRICE&intcmp=a2023-06.bse.ccharter_billigast-just-nu.dme&suppliers=TICKET&destinations=Kreta%2C+Grekland",
+        "type": "beach",
+        "address.city": "Heraklion",
+        "address.region": "Crete",
+        "address.postal_code": "71201",
+        "address.country": "Greece",
+        "image[0].url": "https://www.ticket.se/dam/jcr:88b6205d-17ba-4c3a-b8f0-3c13984e2736/trips-grekland-kreta.90e8099ecbe861dd0ea62c7b6de827ea.jpg",
+        "status": "archived",
+        "custom_label_0": "ticket_egna_flyg_hotell",
+        "price": "",
+        "custom_label_1": "paketresa",
+        "custom_label_2": "pris_per_vuxen_2_vuxna"
+      },
+      "source": {
+        "url": "https://www.ticket.se/resor/grekland/kreta",
+        "name": "Kreta",
+        "country": "Grekland",
+        "image": "https://www.ticket.se/dam/jcr:88b6205d-17ba-4c3a-b8f0-3c13984e2736/trips-grekland-kreta.90e8099ecbe861dd0ea62c7b6de827ea.jpg",
+        "checkedAt": "2026-12-08T12:55:04.984Z"
+      },
+      "geoNote": "Heraklion används som geografisk referensort för ön Kreta.",
+      "geoSource": "https://www.apdkritis.gov.gr/el/node/2814",
+      "image": {
+        "width": 1920,
+        "height": 560,
+        "type": "jpg",
+        "bytes": 370820,
+        "sha256": "2cb0e730e6419053fe86296633290df0e98d56ac1907123aa30f06462c6cb49c"
+      },
+      "pricing": {
+        "segmentId": "paketresa",
+        "segmentName": "Paketresor",
+        "durationRange": "6-17",
+        "searchUrl": "https://www.ticket.se/charter/?duration=6-17&sortField=PRICE&intcmp=a2023-06.bse.ccharter_billigast-just-nu.dme&suppliers=TICKET&destinations=Kreta%2C+Grekland",
+        "availability": "no_matching_packages",
+        "offer": null
+      }
+    },
+    {
+      "row": {
+        "destination_id": "ticket_se_destination_phuket_kortresa",
+        "name": "Phuket",
+        "description": "Tickets egna flyg + hotell-paket till Phuket, 2–6 dagar. Frånpris per vuxen när två vuxna reser tillsammans.",
+        "url": "https://www.ticket.se/charter/?duration=2-6&sortField=PRICE&intcmp=a2023-06.bse.cflight_weekendpaket.dme.egeneric.f1.ggeneric&suppliers=TICKET&destinations=Phuket%2C+Thailand",
+        "type": "beach",
+        "address.city": "Phuket",
+        "address.region": "Phuket",
+        "address.postal_code": "83000",
+        "address.country": "Thailand",
+        "image[0].url": "https://www.ticket.se/dam/jcr:55ad0892-68c0-42a6-9076-47a61fcd61b2/trips-thailand.2026-04-30-09-06-41.jpg",
+        "status": "archived",
+        "custom_label_0": "ticket_egna_flyg_hotell",
+        "price": "",
+        "custom_label_1": "kortresa",
+        "custom_label_2": "pris_per_vuxen_2_vuxna"
+      },
+      "source": {
+        "url": "https://www.ticket.se/resor/thailand/phuket",
+        "name": "Phuket",
+        "country": "Thailand",
+        "image": "https://www.ticket.se/dam/jcr:55ad0892-68c0-42a6-9076-47a61fcd61b2/trips-thailand.2026-04-30-09-06-41.jpg",
+        "checkedAt": "2026-12-08T12:55:04.984Z"
+      },
+      "geoNote": "Phuket stad används som geografisk referensort för ön. Ticket använder en Thailandsbanner även på denna destinationssida.",
+      "geoSource": "https://www.tourismthailand.org/Attraction/phuket-old-town",
+      "image": {
+        "width": 1920,
+        "height": 560,
+        "type": "jpg",
+        "bytes": 553291,
+        "sha256": "5ec6c1049a64581a14cd99280c2460ecc312f78314c94e65145c499961c25724"
+      },
+      "pricing": {
+        "segmentId": "kortresa",
+        "segmentName": "Kortresor",
+        "durationRange": "2-6",
+        "searchUrl": "https://www.ticket.se/charter/?duration=2-6&sortField=PRICE&intcmp=a2023-06.bse.cflight_weekendpaket.dme.egeneric.f1.ggeneric&suppliers=TICKET&destinations=Phuket%2C+Thailand",
+        "availability": "no_matching_packages",
+        "offer": null
+      }
+    },
+    {
+      "row": {
+        "destination_id": "ticket_se_destination_phuket_paketresa",
+        "name": "Phuket",
+        "description": "Tickets egna flyg + hotell-paket till Phuket, 6–17 dagar. Frånpris per vuxen när två vuxna reser tillsammans.",
+        "url": "https://www.ticket.se/charter/?duration=6-17&sortField=PRICE&intcmp=a2023-06.bse.ccharter_billigast-just-nu.dme&suppliers=TICKET&destinations=Phuket%2C+Thailand",
+        "type": "beach",
+        "address.city": "Phuket",
+        "address.region": "Phuket",
+        "address.postal_code": "83000",
+        "address.country": "Thailand",
+        "image[0].url": "https://www.ticket.se/dam/jcr:55ad0892-68c0-42a6-9076-47a61fcd61b2/trips-thailand.2026-04-30-09-06-41.jpg",
+        "status": "active",
+        "custom_label_0": "ticket_egna_flyg_hotell",
+        "price": "12225.00 SEK",
+        "custom_label_1": "paketresa",
+        "custom_label_2": "pris_per_vuxen_2_vuxna"
+      },
+      "source": {
+        "url": "https://www.ticket.se/resor/thailand/phuket",
+        "name": "Phuket",
+        "country": "Thailand",
+        "image": "https://www.ticket.se/dam/jcr:55ad0892-68c0-42a6-9076-47a61fcd61b2/trips-thailand.2026-04-30-09-06-41.jpg",
+        "checkedAt": "2026-12-08T12:55:04.984Z"
+      },
+      "geoNote": "Phuket stad används som geografisk referensort för ön. Ticket använder en Thailandsbanner även på denna destinationssida.",
+      "geoSource": "https://www.tourismthailand.org/Attraction/phuket-old-town",
+      "image": {
+        "width": 1920,
+        "height": 560,
+        "type": "jpg",
+        "bytes": 553291,
+        "sha256": "5ec6c1049a64581a14cd99280c2460ecc312f78314c94e65145c499961c25724"
+      },
+      "pricing": {
+        "segmentId": "paketresa",
+        "segmentName": "Paketresor",
+        "durationRange": "6-17",
+        "searchUrl": "https://www.ticket.se/charter/?duration=6-17&sortField=PRICE&intcmp=a2023-06.bse.ccharter_billigast-just-nu.dme&suppliers=TICKET&destinations=Phuket%2C+Thailand",
+        "availability": "available",
+        "offer": {
+          "id": "25810949635",
+          "hotelId": "180011",
+          "hotelName": "Baan Chaylay Karon",
+          "destinationName": "Karon Beach, Phuket, Thailand",
+          "departureName": "Stockholm Arlanda",
+          "departureCode": "ARN",
+          "departureDate": "2027-04-25",
+          "returnDate": "2027-05-03",
+          "duration": 8,
+          "roomType": "Studio med poolutsikt och balkong, Inga måltider",
+          "pricePerAdult": 12225,
+          "currency": "SEK",
+          "adults": 2,
+          "children": 0,
+          "supplier": "TICKET",
+          "productType": "PACKAGE",
+          "witnessUrl": "https://www.ticket.se/charter/hotell/180011?departures=Stockholm+Arlanda&earliestDeparture=2027-04-25&duration=8-8&offerId=25810949635",
+          "inspectedOffers": 10
+        }
+      }
+    },
+    {
+      "row": {
+        "destination_id": "ticket_se_destination_antalya_kortresa",
+        "name": "Antalya",
+        "description": "Tickets egna flyg + hotell-paket till Antalya, 2–6 dagar. Frånpris per vuxen när två vuxna reser tillsammans.",
+        "url": "https://www.ticket.se/charter/?duration=2-6&sortField=PRICE&intcmp=a2023-06.bse.cflight_weekendpaket.dme.egeneric.f1.ggeneric&suppliers=TICKET&destinations=Antalya%2C+Turkiet",
+        "type": "beach",
+        "address.city": "Antalya",
+        "address.region": "Antalya",
+        "address.postal_code": "07040",
+        "address.country": "Turkey",
+        "image[0].url": "https://www.ticket.se/dam/jcr:6b7bec0b-f715-4a6d-accc-ce794362cd06/trips-turkiet-antalya.2022-02-23-08-21-52.jpg",
+        "status": "archived",
+        "custom_label_0": "ticket_egna_flyg_hotell",
+        "price": "",
+        "custom_label_1": "kortresa",
+        "custom_label_2": "pris_per_vuxen_2_vuxna"
+      },
+      "source": {
+        "url": "https://www.ticket.se/resor/turkiet/antalya",
+        "name": "Antalya",
+        "country": "Turkiet",
+        "image": "https://www.ticket.se/dam/jcr:6b7bec0b-f715-4a6d-accc-ce794362cd06/trips-turkiet-antalya.2022-02-23-08-21-52.jpg",
+        "checkedAt": "2026-12-08T12:55:04.984Z"
+      },
+      "geoNote": "Postnummer för centrala Antalya/Muratpaşa.",
+      "geoSource": "https://antalya.bel.tr/tr/bagli-kurum-ve-sirketler",
+      "image": {
+        "width": 1920,
+        "height": 560,
+        "type": "jpg",
+        "bytes": 206417,
+        "sha256": "c4569f425a7cebde3d434acbc594bdb0e36c3295c956b66a9abc2a75c82816f6"
+      },
+      "pricing": {
+        "segmentId": "kortresa",
+        "segmentName": "Kortresor",
+        "durationRange": "2-6",
+        "searchUrl": "https://www.ticket.se/charter/?duration=2-6&sortField=PRICE&intcmp=a2023-06.bse.cflight_weekendpaket.dme.egeneric.f1.ggeneric&suppliers=TICKET&destinations=Antalya%2C+Turkiet",
+        "availability": "no_matching_packages",
+        "offer": null
+      }
+    },
+    {
+      "row": {
+        "destination_id": "ticket_se_destination_antalya_paketresa",
+        "name": "Antalya",
+        "description": "Tickets egna flyg + hotell-paket till Antalya, 6–17 dagar. Frånpris per vuxen när två vuxna reser tillsammans.",
+        "url": "https://www.ticket.se/charter/?duration=6-17&sortField=PRICE&intcmp=a2023-06.bse.ccharter_billigast-just-nu.dme&suppliers=TICKET&destinations=Antalya%2C+Turkiet",
+        "type": "beach",
+        "address.city": "Antalya",
+        "address.region": "Antalya",
+        "address.postal_code": "07040",
+        "address.country": "Turkey",
+        "image[0].url": "https://www.ticket.se/dam/jcr:6b7bec0b-f715-4a6d-accc-ce794362cd06/trips-turkiet-antalya.2022-02-23-08-21-52.jpg",
+        "status": "archived",
+        "custom_label_0": "ticket_egna_flyg_hotell",
+        "price": "",
+        "custom_label_1": "paketresa",
+        "custom_label_2": "pris_per_vuxen_2_vuxna"
+      },
+      "source": {
+        "url": "https://www.ticket.se/resor/turkiet/antalya",
+        "name": "Antalya",
+        "country": "Turkiet",
+        "image": "https://www.ticket.se/dam/jcr:6b7bec0b-f715-4a6d-accc-ce794362cd06/trips-turkiet-antalya.2022-02-23-08-21-52.jpg",
+        "checkedAt": "2026-12-08T12:55:04.984Z"
+      },
+      "geoNote": "Postnummer för centrala Antalya/Muratpaşa.",
+      "geoSource": "https://antalya.bel.tr/tr/bagli-kurum-ve-sirketler",
+      "image": {
+        "width": 1920,
+        "height": 560,
+        "type": "jpg",
+        "bytes": 206417,
+        "sha256": "c4569f425a7cebde3d434acbc594bdb0e36c3295c956b66a9abc2a75c82816f6"
+      },
+      "pricing": {
+        "segmentId": "paketresa",
+        "segmentName": "Paketresor",
+        "durationRange": "6-17",
+        "searchUrl": "https://www.ticket.se/charter/?duration=6-17&sortField=PRICE&intcmp=a2023-06.bse.ccharter_billigast-just-nu.dme&suppliers=TICKET&destinations=Antalya%2C+Turkiet",
+        "availability": "no_matching_packages",
+        "offer": null
+      }
+    }
+  ],
+  "priceValidUntil": "2026-12-09T12:55:04.984Z"
+}

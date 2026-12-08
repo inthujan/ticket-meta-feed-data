@@ -1,0 +1,20 @@
+{
+  "publishedAt": "2026-12-08T13:29:52.724Z",
+  "sourceGeneratedAt": "2026-12-08T12:55:04.984Z",
+  "priceValidUntil": "2026-12-09T12:55:04.984Z",
+  "reason": "fresh",
+  "activeCount": 5,
+  "archivedCount": 9,
+  "metaImportVerified": false,
+  "files": {
+    "meta-destinations.csv": {
+      "sha256": "4694d29a8c44be089ea3a470f09404466d02e3c249fb5b8ff1eba87d08b34882"
+    },
+    "meta-ticket-kortresa.csv": {
+      "sha256": "9717b9aef71573737e82b9726082be48e19f7f178c77e2d19635088121459464"
+    },
+    "meta-ticket-paketresa.csv": {
+      "sha256": "29fb1d56f20c7acee2a845610ec38382b7bede30abb4f9fbba5215fbb4c43e91"
+    }
+  }
+}
