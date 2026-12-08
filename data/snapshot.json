@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T12:55:04.984Z",
+  "generatedAt": "2026-12-08T13:47:53.527Z",
   "priceIncluded": true,
   "items": [
     {
@@ -25,7 +25,7 @@
         "name": "Gdansk",
         "country": "Polen",
         "image": "https://www.ticket.se/dam/jcr:5cea875f-f7ef-41b0-8007-6d1cc645b608/trips-polen-gdansk.fe308ba5e90bdbf886027270290464c0.jpg",
-        "checkedAt": "2026-12-08T12:55:04.984Z"
+        "checkedAt": "2026-12-08T13:47:53.527Z"
       },
       "geoNote": "Geografisk referens för Gdansks stadskärna.",
       "geoSource": "https://www.gdansk.pl/PKGM/kontakt",
@@ -87,7 +87,7 @@
         "name": "Gdansk",
         "country": "Polen",
         "image": "https://www.ticket.se/dam/jcr:5cea875f-f7ef-41b0-8007-6d1cc645b608/trips-polen-gdansk.fe308ba5e90bdbf886027270290464c0.jpg",
-        "checkedAt": "2026-12-08T12:55:04.984Z"
+        "checkedAt": "2026-12-08T13:47:53.527Z"
       },
       "geoNote": "Geografisk referens för Gdansks stadskärna.",
       "geoSource": "https://www.gdansk.pl/PKGM/kontakt",
@@ -130,7 +130,7 @@
         "name": "Alicante",
         "country": "Spanien",
         "image": "https://www.ticket.se/dam/jcr:3c4aa33d-8f68-436d-b78b-94a266488380/trips-spanien-alicante.bd5c68a3e4e50eefb41691a36e1fd7f9.jpg",
-        "checkedAt": "2026-12-08T12:55:04.984Z"
+        "checkedAt": "2026-12-08T13:47:53.527Z"
       },
       "geoNote": "Geografisk referens för centrala Alicante. Paketsökningen använder Tickets fullständiga ortnamn Alicante, Costa Blanca, Spanien.",
       "geoSource": "https://www.alicante.es/es/equipamientos/oficina-informacion-turistica-puerto-alicante",
@@ -173,7 +173,7 @@
         "name": "Alicante",
         "country": "Spanien",
         "image": "https://www.ticket.se/dam/jcr:3c4aa33d-8f68-436d-b78b-94a266488380/trips-spanien-alicante.bd5c68a3e4e50eefb41691a36e1fd7f9.jpg",
-        "checkedAt": "2026-12-08T12:55:04.984Z"
+        "checkedAt": "2026-12-08T13:47:53.527Z"
       },
       "geoNote": "Geografisk referens för centrala Alicante. Paketsökningen använder Tickets fullständiga ortnamn Alicante, Costa Blanca, Spanien.",
       "geoSource": "https://www.alicante.es/es/equipamientos/oficina-informacion-turistica-puerto-alicante",
@@ -235,7 +235,7 @@
         "name": "Mallorca",
         "country": "Spanien",
         "image": "https://www.ticket.se/dam/jcr:53d3d3b6-8ce7-43c0-abf7-83be21f81b7c/trips-spanien-mallorca.a68cbe9e930a389bcdb688a00f8c6c57.jpg",
-        "checkedAt": "2026-12-08T12:55:04.984Z"
+        "checkedAt": "2026-12-08T13:47:53.527Z"
       },
       "geoNote": "Palma används som geografisk referensort för ön Mallorca.",
       "geoSource": "https://kovri.es/cp/07001/",
@@ -297,7 +297,7 @@
         "name": "Mallorca",
         "country": "Spanien",
         "image": "https://www.ticket.se/dam/jcr:53d3d3b6-8ce7-43c0-abf7-83be21f81b7c/trips-spanien-mallorca.a68cbe9e930a389bcdb688a00f8c6c57.jpg",
-        "checkedAt": "2026-12-08T12:55:04.984Z"
+        "checkedAt": "2026-12-08T13:47:53.527Z"
       },
       "geoNote": "Palma används som geografisk referensort för ön Mallorca.",
       "geoSource": "https://kovri.es/cp/07001/",
@@ -359,7 +359,7 @@
         "name": "Rhodos",
         "country": "Grekland",
         "image": "https://www.ticket.se/dam/jcr:446d3ce1-eb60-4cfe-afbf-e93395c12e24/trips-grekland.2024-02-09-09-22-16.jpg",
-        "checkedAt": "2026-12-08T12:55:04.984Z"
+        "checkedAt": "2026-12-08T13:47:53.527Z"
       },
       "geoNote": "Rhodos stad används som geografisk referensort för ön. Ticket använder en Greklandsbanner även på denna destinationssida.",
       "geoSource": "https://en.wikipedia.org/wiki/Rhodes",
@@ -402,7 +402,7 @@
         "name": "Rhodos",
         "country": "Grekland",
         "image": "https://www.ticket.se/dam/jcr:446d3ce1-eb60-4cfe-afbf-e93395c12e24/trips-grekland.2024-02-09-09-22-16.jpg",
-        "checkedAt": "2026-12-08T12:55:04.984Z"
+        "checkedAt": "2026-12-08T13:47:53.527Z"
       },
       "geoNote": "Rhodos stad används som geografisk referensort för ön. Ticket använder en Greklandsbanner även på denna destinationssida.",
       "geoSource": "https://en.wikipedia.org/wiki/Rhodes",
@@ -445,7 +445,7 @@
         "name": "Kreta",
         "country": "Grekland",
         "image": "https://www.ticket.se/dam/jcr:88b6205d-17ba-4c3a-b8f0-3c13984e2736/trips-grekland-kreta.90e8099ecbe861dd0ea62c7b6de827ea.jpg",
-        "checkedAt": "2026-12-08T12:55:04.984Z"
+        "checkedAt": "2026-12-08T13:47:53.527Z"
       },
       "geoNote": "Heraklion används som geografisk referensort för ön Kreta.",
       "geoSource": "https://www.apdkritis.gov.gr/el/node/2814",
@@ -488,7 +488,7 @@
         "name": "Kreta",
         "country": "Grekland",
         "image": "https://www.ticket.se/dam/jcr:88b6205d-17ba-4c3a-b8f0-3c13984e2736/trips-grekland-kreta.90e8099ecbe861dd0ea62c7b6de827ea.jpg",
-        "checkedAt": "2026-12-08T12:55:04.984Z"
+        "checkedAt": "2026-12-08T13:47:53.527Z"
       },
       "geoNote": "Heraklion används som geografisk referensort för ön Kreta.",
       "geoSource": "https://www.apdkritis.gov.gr/el/node/2814",
@@ -531,7 +531,7 @@
         "name": "Phuket",
         "country": "Thailand",
         "image": "https://www.ticket.se/dam/jcr:55ad0892-68c0-42a6-9076-47a61fcd61b2/trips-thailand.2026-04-30-09-06-41.jpg",
-        "checkedAt": "2026-12-08T12:55:04.984Z"
+        "checkedAt": "2026-12-08T13:47:53.527Z"
       },
       "geoNote": "Phuket stad används som geografisk referensort för ön. Ticket använder en Thailandsbanner även på denna destinationssida.",
       "geoSource": "https://www.tourismthailand.org/Attraction/phuket-old-town",
@@ -574,7 +574,7 @@
         "name": "Phuket",
         "country": "Thailand",
         "image": "https://www.ticket.se/dam/jcr:55ad0892-68c0-42a6-9076-47a61fcd61b2/trips-thailand.2026-04-30-09-06-41.jpg",
-        "checkedAt": "2026-12-08T12:55:04.984Z"
+        "checkedAt": "2026-12-08T13:47:53.527Z"
       },
       "geoNote": "Phuket stad används som geografisk referensort för ön. Ticket använder en Thailandsbanner även på denna destinationssida.",
       "geoSource": "https://www.tourismthailand.org/Attraction/phuket-old-town",
@@ -636,7 +636,7 @@
         "name": "Antalya",
         "country": "Turkiet",
         "image": "https://www.ticket.se/dam/jcr:6b7bec0b-f715-4a6d-accc-ce794362cd06/trips-turkiet-antalya.2022-02-23-08-21-52.jpg",
-        "checkedAt": "2026-12-08T12:55:04.984Z"
+        "checkedAt": "2026-12-08T13:47:53.527Z"
       },
       "geoNote": "Postnummer för centrala Antalya/Muratpaşa.",
       "geoSource": "https://antalya.bel.tr/tr/bagli-kurum-ve-sirketler",
@@ -679,7 +679,7 @@
         "name": "Antalya",
         "country": "Turkiet",
         "image": "https://www.ticket.se/dam/jcr:6b7bec0b-f715-4a6d-accc-ce794362cd06/trips-turkiet-antalya.2022-02-23-08-21-52.jpg",
-        "checkedAt": "2026-12-08T12:55:04.984Z"
+        "checkedAt": "2026-12-08T13:47:53.527Z"
       },
       "geoNote": "Postnummer för centrala Antalya/Muratpaşa.",
       "geoSource": "https://antalya.bel.tr/tr/bagli-kurum-ve-sirketler",
@@ -700,5 +700,5 @@
       }
     }
   ],
-  "priceValidUntil": "2026-12-09T12:55:04.984Z"
+  "priceValidUntil": "2026-12-09T13:47:53.527Z"
 }
