@@ -1,5 +1,5 @@
 {
-  "publishedAt": "2026-12-09T11:38:45.273Z",
+  "publishedAt": "2026-12-09T12:54:57.714Z",
   "sourceGeneratedAt": "2026-12-09T11:34:30.787Z",
   "priceValidUntil": "2026-12-10T11:34:30.787Z",
   "reason": "fresh",
@@ -44,13 +44,13 @@
   "warnings": [],
   "files": {
     "meta-destinations.csv": {
-      "sha256": "c6d5d0869e89d680a76955801666c544d5819446c475b77360c60538b0a95948"
+      "sha256": "c40c38bf734d6058e15fdd4cb48bd9d84f529c39766f91ba0e2b3a22a3dc64be"
     },
     "meta-ticket-kortresa.csv": {
-      "sha256": "7f9d032686adf6a019d3fb24ed09ce878645fe0ac15c78a33b02b911381ba8c5"
+      "sha256": "331efc2a5495259ea66b195ffbda0763e27772e927db42fa9b7cecec59751e87"
     },
     "meta-ticket-paketresa.csv": {
-      "sha256": "0d08a83573f2d37a643cc0fc38ac2ad1c941a3a359ed5ec6c53f6aab40e6c012"
+      "sha256": "cf8780a2150152632366a7abe9fc37bd75ffdb54d396e96166496a6cc03835d6"
     }
   }
 }
