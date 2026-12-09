@@ -1,62 +1,56 @@
 {
-  "publishedAt": "2026-12-08T14:59:46.061Z",
-  "sourceGeneratedAt": "2026-12-08T14:55:00.609Z",
-  "priceValidUntil": "2026-12-09T14:55:00.609Z",
+  "publishedAt": "2026-12-09T11:34:07.463Z",
+  "sourceGeneratedAt": "2026-12-09T11:25:42.641Z",
+  "priceValidUntil": "2026-12-10T11:25:42.641Z",
   "reason": "fresh",
-  "activeCount": 764,
-  "archivedCount": 15,
+  "activeCount": 773,
+  "archivedCount": 779,
   "metaImportVerified": false,
   "inventoryMode": true,
   "coverage": [
     {
       "segmentId": "alla",
       "duration": "all",
-      "pages": 65,
-      "rawCount": 645,
-      "uniqueCount": 645,
+      "pages": 66,
+      "rawCount": 651,
+      "uniqueCount": 651,
       "duplicates": 0,
       "complete": true,
-      "terminalPageCount": 5
+      "terminalPageCount": 1
     },
     {
       "segmentId": "kortresa",
       "duration": "2-6",
-      "pages": 44,
-      "rawCount": 433,
-      "uniqueCount": 433,
+      "pages": 45,
+      "rawCount": 447,
+      "uniqueCount": 447,
       "duplicates": 0,
       "complete": true,
-      "terminalPageCount": 3
+      "terminalPageCount": 7
     },
     {
       "segmentId": "paketresa",
       "duration": "6-17",
       "pages": 34,
-      "rawCount": 338,
-      "uniqueCount": 338,
+      "rawCount": 337,
+      "uniqueCount": 337,
       "duplicates": 0,
       "complete": true,
-      "terminalPageCount": 8
+      "terminalPageCount": 7
     }
   ],
-  "hotelCount": 645,
-  "imageUnavailableCount": 1,
-  "warnings": [
-    {
-      "id": "ticket_offer_25810942815",
-      "name": "Lemon & Soul Las Palmas – Las Palmas, Gran Canaria, Kanarieöarna, Spanien",
-      "reason": "Ingen godkänd bild i hotellets publika bildgalleri (20 adresser kontrollerade)."
-    }
-  ],
+  "hotelCount": 651,
+  "imageUnavailableCount": 0,
+  "warnings": [],
   "files": {
     "meta-destinations.csv": {
-      "sha256": "a2e3a508d0257228da4c96fb5f842ce2c749d5d746c3739a9e9c3ab5ad14a8e9"
+      "sha256": "c6d5d0869e89d680a76955801666c544d5819446c475b77360c60538b0a95948"
     },
     "meta-ticket-kortresa.csv": {
-      "sha256": "1d7660aabb53a2d571156a097150561021c4e4f356de9bc3444abdd23fa82f2b"
+      "sha256": "7f9d032686adf6a019d3fb24ed09ce878645fe0ac15c78a33b02b911381ba8c5"
     },
     "meta-ticket-paketresa.csv": {
-      "sha256": "58b7ae5f0f1dcf34997b69f74accd9d50c387529403e689ff85b9964fa2ef7c4"
+      "sha256": "0d08a83573f2d37a643cc0fc38ac2ad1c941a3a359ed5ec6c53f6aab40e6c012"
     }
   }
 }
