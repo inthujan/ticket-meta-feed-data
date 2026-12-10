@@ -1,7 +1,7 @@
 {
-  "publishedAt": "2026-12-09T13:04:19.803Z",
-  "sourceGeneratedAt": "2026-12-09T12:59:24.709Z",
-  "priceValidUntil": "2026-12-10T12:59:24.709Z",
+  "publishedAt": "2026-12-10T08:55:40.242Z",
+  "sourceGeneratedAt": "2026-12-10T08:49:23.037Z",
+  "priceValidUntil": "2026-12-11T08:49:23.037Z",
   "reason": "fresh",
   "activeCount": 773,
   "archivedCount": 779,
@@ -44,13 +44,21 @@
   "warnings": [],
   "files": {
     "meta-destinations.csv": {
-      "sha256": "c40c38bf734d6058e15fdd4cb48bd9d84f529c39766f91ba0e2b3a22a3dc64be"
+      "sha256": "e4e632b73cfcd07bff7fffa15317da5c891e039e4cbe8fb94847b408ff9b19a7"
     },
     "meta-ticket-kortresa.csv": {
-      "sha256": "331efc2a5495259ea66b195ffbda0763e27772e927db42fa9b7cecec59751e87"
+      "sha256": "d0225fe8db6fcf66e4d772c48fa29c2e756710cb8951c09ef59d5435b043d566"
     },
     "meta-ticket-paketresa.csv": {
       "sha256": "cf8780a2150152632366a7abe9fc37bd75ffdb54d396e96166496a6cc03835d6"
     }
+  },
+  "lastRun": {
+    "checkedAt": "2026-12-10T08:55:40.922Z",
+    "event": "push",
+    "requestedMode": null,
+    "mode": "refresh",
+    "result": "success",
+    "url": "https://github.com/inthujan/ticket-meta-feed/actions/runs/48508234290"
   }
 }
