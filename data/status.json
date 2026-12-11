@@ -1,10 +1,10 @@
 {
-  "publishedAt": "2026-12-11T06:22:55.757Z",
+  "publishedAt": "2026-12-11T15:13:00.300Z",
   "sourceGeneratedAt": "2026-12-11T06:17:40.196Z",
   "priceValidUntil": "2026-12-12T06:17:40.196Z",
-  "reason": "fresh",
-  "activeCount": 773,
-  "archivedCount": 779,
+  "reason": "scrape_failed",
+  "activeCount": 0,
+  "archivedCount": 1552,
   "metaImportVerified": false,
   "inventoryMode": true,
   "coverage": [
@@ -39,26 +39,26 @@
       "terminalPageCount": 7
     }
   ],
-  "hotelCount": 651,
+  "hotelCount": 0,
   "imageUnavailableCount": 0,
   "warnings": [],
   "files": {
     "meta-destinations.csv": {
-      "sha256": "e4e632b73cfcd07bff7fffa15317da5c891e039e4cbe8fb94847b408ff9b19a7"
+      "sha256": "4be28dc3aee25934538053262ccdbe81e56ebb2c887a3618eda0c95573e56f53"
     },
     "meta-ticket-kortresa.csv": {
-      "sha256": "d0225fe8db6fcf66e4d772c48fa29c2e756710cb8951c09ef59d5435b043d566"
+      "sha256": "13efeeff8fdb23a51c516987b0595cbbf530755807261a208f110b901e44db98"
     },
     "meta-ticket-paketresa.csv": {
-      "sha256": "cf8780a2150152632366a7abe9fc37bd75ffdb54d396e96166496a6cc03835d6"
+      "sha256": "9f66b2f19447d2081a88e9bbf1f7410e71c6f2b151bfae2fd9474ba22e9912e0"
     }
   },
   "lastRun": {
-    "checkedAt": "2026-12-11T09:53:27.671Z",
-    "event": "schedule",
+    "checkedAt": "2026-12-11T15:13:00.899Z",
+    "event": "push",
     "requestedMode": null,
-    "mode": "guard",
-    "result": "success",
-    "url": "https://github.com/inthujan/ticket-meta-feed/actions/runs/48758344795"
+    "mode": "refresh",
+    "result": "failure",
+    "url": "https://github.com/inthujan/ticket-meta-feed/actions/runs/48809999023"
   }
 }
