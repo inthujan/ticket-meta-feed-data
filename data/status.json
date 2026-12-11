@@ -1,9 +1,9 @@
 {
-  "publishedAt": "2026-12-11T15:13:00.300Z",
-  "sourceGeneratedAt": "2026-12-11T06:17:40.196Z",
-  "priceValidUntil": "2026-12-12T06:17:40.196Z",
-  "reason": "scrape_failed",
-  "activeCount": 0,
+  "publishedAt": "2026-12-11T15:24:31.832Z",
+  "sourceGeneratedAt": "2026-12-11T15:18:36.608Z",
+  "priceValidUntil": "2026-12-12T15:18:36.608Z",
+  "reason": "fresh",
+  "activeCount": 775,
   "archivedCount": 1552,
   "metaImportVerified": false,
   "inventoryMode": true,
@@ -12,53 +12,53 @@
       "segmentId": "alla",
       "duration": "all",
       "pages": 66,
-      "rawCount": 651,
-      "uniqueCount": 651,
-      "duplicates": 0,
+      "rawCount": 659,
+      "uniqueCount": 658,
+      "duplicates": 1,
       "complete": true,
-      "terminalPageCount": 1
+      "terminalPageCount": 9
     },
     {
       "segmentId": "kortresa",
       "duration": "2-6",
-      "pages": 45,
-      "rawCount": 447,
-      "uniqueCount": 447,
-      "duplicates": 0,
+      "pages": 44,
+      "rawCount": 432,
+      "uniqueCount": 431,
+      "duplicates": 1,
       "complete": true,
-      "terminalPageCount": 7
+      "terminalPageCount": 2
     },
     {
       "segmentId": "paketresa",
       "duration": "6-17",
-      "pages": 34,
-      "rawCount": 337,
-      "uniqueCount": 337,
+      "pages": 36,
+      "rawCount": 351,
+      "uniqueCount": 351,
       "duplicates": 0,
       "complete": true,
-      "terminalPageCount": 7
+      "terminalPageCount": 1
     }
   ],
-  "hotelCount": 0,
+  "hotelCount": 658,
   "imageUnavailableCount": 0,
   "warnings": [],
   "files": {
     "meta-destinations.csv": {
-      "sha256": "4be28dc3aee25934538053262ccdbe81e56ebb2c887a3618eda0c95573e56f53"
+      "sha256": "d674c74053f54a05162acf372fc3c9d36ead9cea2cca6fe56877aa59940e3e0d"
     },
     "meta-ticket-kortresa.csv": {
-      "sha256": "13efeeff8fdb23a51c516987b0595cbbf530755807261a208f110b901e44db98"
+      "sha256": "ba854c420f759ef82ce7e4c0b5f41f991aec1473950d2e53328a5f1dce8bb445"
     },
     "meta-ticket-paketresa.csv": {
-      "sha256": "9f66b2f19447d2081a88e9bbf1f7410e71c6f2b151bfae2fd9474ba22e9912e0"
+      "sha256": "7219947789f9d7f13ec0e4d8c21f588560a86c86b7d6cfea9e5f2d9a3e23a36a"
     }
   },
   "lastRun": {
-    "checkedAt": "2026-12-11T15:13:00.899Z",
+    "checkedAt": "2026-12-11T15:24:32.382Z",
     "event": "push",
     "requestedMode": null,
     "mode": "refresh",
-    "result": "failure",
-    "url": "https://github.com/inthujan/ticket-meta-feed/actions/runs/48809999023"
+    "result": "success",
+    "url": "https://github.com/inthujan/ticket-meta-feed/actions/runs/48811987423"
   }
 }
