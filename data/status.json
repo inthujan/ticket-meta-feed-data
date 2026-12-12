@@ -1,7 +1,7 @@
 {
-  "publishedAt": "2026-12-11T15:24:31.832Z",
-  "sourceGeneratedAt": "2026-12-11T15:18:36.608Z",
-  "priceValidUntil": "2026-12-12T15:18:36.608Z",
+  "publishedAt": "2026-12-12T06:22:15.263Z",
+  "sourceGeneratedAt": "2026-12-12T06:17:30.110Z",
+  "priceValidUntil": "2026-12-13T06:17:30.110Z",
   "reason": "fresh",
   "activeCount": 775,
   "archivedCount": 1552,
@@ -54,11 +54,11 @@
     }
   },
   "lastRun": {
-    "checkedAt": "2026-12-12T03:45:40.253Z",
-    "event": "schedule",
-    "requestedMode": null,
-    "mode": "guard",
+    "checkedAt": "2026-12-12T06:22:16.077Z",
+    "event": "workflow_dispatch",
+    "requestedMode": "auto",
+    "mode": "refresh",
     "result": "success",
-    "url": "https://github.com/inthujan/ticket-meta-feed/actions/runs/48926888805"
+    "url": "https://github.com/inthujan/ticket-meta-feed/actions/runs/48940716081"
   }
 }
