@@ -1,10 +1,10 @@
 {
-  "publishedAt": "2026-12-14T06:23:25.917Z",
-  "sourceGeneratedAt": "2026-12-14T06:17:27.481Z",
-  "priceValidUntil": "2026-12-15T06:17:27.481Z",
+  "publishedAt": "2026-12-15T06:23:25.959Z",
+  "sourceGeneratedAt": "2026-12-15T06:17:28.965Z",
+  "priceValidUntil": "2026-12-16T06:17:28.965Z",
   "reason": "fresh",
-  "activeCount": 734,
-  "archivedCount": 3100,
+  "activeCount": 736,
+  "archivedCount": 3835,
   "metaImportVerified": false,
   "inventoryMode": true,
   "coverage": [
@@ -12,69 +12,59 @@
       "segmentId": "alla",
       "duration": "all",
       "pages": 63,
-      "rawCount": 623,
-      "uniqueCount": 623,
+      "rawCount": 624,
+      "uniqueCount": 624,
       "duplicates": 0,
       "complete": true,
-      "terminalPageCount": 3
+      "terminalPageCount": 4
     },
     {
       "segmentId": "kortresa",
       "duration": "2-6",
       "pages": 42,
-      "rawCount": 412,
-      "uniqueCount": 412,
+      "rawCount": 413,
+      "uniqueCount": 413,
       "duplicates": 0,
       "complete": true,
-      "terminalPageCount": 2
+      "terminalPageCount": 3
     },
     {
       "segmentId": "paketresa",
       "duration": "6-17",
       "pages": 34,
-      "rawCount": 333,
-      "uniqueCount": 333,
+      "rawCount": 335,
+      "uniqueCount": 335,
       "duplicates": 0,
       "complete": true,
-      "terminalPageCount": 3
+      "terminalPageCount": 5
     }
   ],
-  "hotelCount": 623,
-  "imageUnavailableCount": 3,
+  "hotelCount": 624,
+  "imageUnavailableCount": 1,
   "warnings": [
     {
-      "id": "ticket_offer_25848137002",
-      "name": "Catalonia Majorica – Palma de Mallorca, Mallorca, Spanien",
-      "reason": "Ingen godkänd bild i hotellets publika bildgalleri (2 adresser kontrollerade)."
-    },
-    {
-      "id": "ticket_offer_25848143672",
+      "id": "ticket_offer_25853813984",
       "name": "Lemon & Soul Las Palmas – Las Palmas, Gran Canaria, Kanarieöarna, Spanien",
       "reason": "Ingen godkänd bild i hotellets publika bildgalleri (20 adresser kontrollerade)."
-    },
-    {
-      "id": "ticket_offer_25848143514",
-      "name": "Catalonia Majorica – Palma de Mallorca, Mallorca, Spanien",
-      "reason": "Ingen godkänd bild i hotellets publika bildgalleri (2 adresser kontrollerade)."
     }
   ],
   "files": {
     "meta-destinations.csv": {
-      "sha256": "43ea96c3ad7c7977694c7f78e013aea35b138b4ba364dc7054cb95916a85f766"
+      "sha256": "fb602ccf98c2c7d0a92b1d15bf36b71edb5d6d70bf3cc01a3339f8686cfdda5a"
     },
     "meta-ticket-kortresa.csv": {
-      "sha256": "99c91d133e96947350fdd8f8077b3b2a45528ec63f6dc1eb15949dcec056bab1"
+      "sha256": "5f240cab152bf5d10ab60beed373e7114d3391d2eb53de903d82009ad0bf1ae8"
     },
     "meta-ticket-paketresa.csv": {
-      "sha256": "4cb42caa63790fbd53e4cd0e68f0f4ae6879254d0e2c2e27547ddfe3b137e409"
+      "sha256": "b31698fc4cf2917a7ed30469193abb2c62852d6b0ceaef7e47b31ca007a188b5"
     }
   },
   "lastRun": {
-    "checkedAt": "2026-12-15T01:43:22.791Z",
-    "event": "schedule",
-    "requestedMode": null,
-    "mode": "guard",
+    "checkedAt": "2026-12-15T06:23:26.960Z",
+    "event": "workflow_dispatch",
+    "requestedMode": "auto",
+    "mode": "refresh",
     "result": "success",
-    "url": "https://github.com/inthujan/ticket-meta-feed/actions/runs/49440649611"
+    "url": "https://github.com/inthujan/ticket-meta-feed/actions/runs/49477942908"
   }
 }
