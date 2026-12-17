@@ -1,10 +1,10 @@
 {
-  "publishedAt": "2026-12-16T06:33:05.261Z",
-  "sourceGeneratedAt": "2026-12-16T06:17:26.685Z",
-  "priceValidUntil": "2026-12-17T06:17:26.685Z",
+  "publishedAt": "2026-12-17T06:24:36.810Z",
+  "sourceGeneratedAt": "2026-12-17T06:17:26.442Z",
+  "priceValidUntil": "2026-12-18T06:17:26.442Z",
   "reason": "fresh",
-  "activeCount": 745,
-  "archivedCount": 4572,
+  "activeCount": 742,
+  "archivedCount": 5318,
   "metaImportVerified": false,
   "inventoryMode": true,
   "coverage": [
@@ -12,59 +12,59 @@
       "segmentId": "alla",
       "duration": "all",
       "pages": 64,
-      "rawCount": 634,
-      "uniqueCount": 634,
+      "rawCount": 635,
+      "uniqueCount": 635,
       "duplicates": 0,
       "complete": true,
-      "terminalPageCount": 4
+      "terminalPageCount": 5
     },
     {
       "segmentId": "kortresa",
       "duration": "2-6",
       "pages": 42,
-      "rawCount": 414,
-      "uniqueCount": 414,
+      "rawCount": 416,
+      "uniqueCount": 416,
       "duplicates": 0,
       "complete": true,
-      "terminalPageCount": 4
+      "terminalPageCount": 6
     },
     {
       "segmentId": "paketresa",
       "duration": "6-17",
-      "pages": 35,
-      "rawCount": 345,
-      "uniqueCount": 345,
+      "pages": 34,
+      "rawCount": 337,
+      "uniqueCount": 337,
       "duplicates": 0,
       "complete": true,
-      "terminalPageCount": 5
+      "terminalPageCount": 7
     }
   ],
-  "hotelCount": 634,
+  "hotelCount": 635,
   "imageUnavailableCount": 1,
   "warnings": [
     {
-      "id": "ticket_offer_25861460200",
-      "name": "Lemon & Soul Las Palmas – Las Palmas, Gran Canaria, Kanarieöarna, Spanien",
-      "reason": "Ingen godkänd bild i hotellets publika bildgalleri (20 adresser kontrollerade)."
+      "id": "ticket_offer_25868143045",
+      "name": "Sol Puerto de la Cruz Tenerife – Puerto de la Cruz, Teneriffa, Kanarieöarna, Spanien",
+      "reason": "Ingen godkänd bild i hotellets publika bildgalleri (10 adresser kontrollerade)."
     }
   ],
   "files": {
     "meta-destinations.csv": {
-      "sha256": "49f04839b294d4c5e12e2df822b3d0b9740238f547469242a342b8f178b6a98c"
+      "sha256": "48a7d154ece931be7adaae82c4c44a03c2d3545cc17de8ea7b5a23bec4373c92"
     },
     "meta-ticket-kortresa.csv": {
-      "sha256": "bd2ff02d54ee5c68962828aac8be905e7d40cf04445cd79a448536b060c31c54"
+      "sha256": "8670e241db0d70ef4a1d95a24dc6a39ee8218c40704691fff939ae51582198e8"
     },
     "meta-ticket-paketresa.csv": {
-      "sha256": "6c1a87b3a826ffb5ab49dcf5a01132813d8c356e593da4754c61e86d92f95d7b"
+      "sha256": "07e8cf995b90224f46e22b26e1a56f43662a80614838cb5e68e74bfdf2643571"
     }
   },
   "lastRun": {
-    "checkedAt": "2026-12-17T00:38:08.782Z",
-    "event": "schedule",
-    "requestedMode": null,
-    "mode": "guard",
+    "checkedAt": "2026-12-17T06:24:37.545Z",
+    "event": "workflow_dispatch",
+    "requestedMode": "auto",
+    "mode": "refresh",
     "result": "success",
-    "url": "https://github.com/inthujan/ticket-meta-feed/actions/runs/49943120391"
+    "url": "https://github.com/inthujan/ticket-meta-feed/actions/runs/49990635326"
   }
 }
