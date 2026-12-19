@@ -1,70 +1,70 @@
 {
-  "publishedAt": "2026-12-18T06:24:01.951Z",
-  "sourceGeneratedAt": "2026-12-18T06:17:35.397Z",
-  "priceValidUntil": "2026-12-19T06:17:35.397Z",
+  "publishedAt": "2026-12-19T06:24:17.154Z",
+  "sourceGeneratedAt": "2026-12-19T06:17:32.751Z",
+  "priceValidUntil": "2026-12-20T06:17:32.751Z",
   "reason": "fresh",
-  "activeCount": 729,
-  "archivedCount": 6061,
+  "activeCount": 723,
+  "archivedCount": 6791,
   "metaImportVerified": false,
   "inventoryMode": true,
   "coverage": [
     {
       "segmentId": "alla",
       "duration": "all",
-      "pages": 63,
-      "rawCount": 623,
-      "uniqueCount": 623,
+      "pages": 64,
+      "rawCount": 632,
+      "uniqueCount": 632,
       "duplicates": 0,
       "complete": true,
-      "terminalPageCount": 3
+      "terminalPageCount": 2
     },
     {
       "segmentId": "kortresa",
       "duration": "2-6",
-      "pages": 42,
-      "rawCount": 415,
-      "uniqueCount": 415,
+      "pages": 40,
+      "rawCount": 397,
+      "uniqueCount": 397,
       "duplicates": 0,
       "complete": true,
-      "terminalPageCount": 5
+      "terminalPageCount": 7
     },
     {
       "segmentId": "paketresa",
       "duration": "6-17",
-      "pages": 33,
-      "rawCount": 324,
-      "uniqueCount": 324,
+      "pages": 34,
+      "rawCount": 334,
+      "uniqueCount": 334,
       "duplicates": 0,
       "complete": true,
       "terminalPageCount": 4
     }
   ],
-  "hotelCount": 623,
+  "hotelCount": 632,
   "imageUnavailableCount": 1,
   "warnings": [
     {
-      "id": "ticket_offer_25876163497",
-      "name": "Lemon & Soul Las Palmas – Las Palmas, Gran Canaria, Kanarieöarna, Spanien",
-      "reason": "Ingen godkänd bild i hotellets publika bildgalleri (20 adresser kontrollerade)."
+      "id": "ticket_offer_25883623453",
+      "name": "Hotel Best Jacaranda – Playa de Fanabé, Teneriffa, Kanarieöarna, Spanien",
+      "reason": "Ingen godkänd bild i hotellets publika bildgalleri (11 adresser kontrollerade)."
     }
   ],
   "files": {
     "meta-destinations.csv": {
-      "sha256": "57383462b8a6d653aa1128a5f7125380ac8198d86e0af9de12c37961e5444f6f"
+      "sha256": "f7a5dcc79501ee3960dfb7ff39ca97ca017368d46a46b4361b6b4933671c2694"
     },
     "meta-ticket-kortresa.csv": {
-      "sha256": "721c8c22483c69188971fb4ee15e5186dec2f08f1409a690d2179d77275df9a1"
+      "sha256": "8a4faa89b3283063678a8254c7e42c14466e4c35c320c206ae57e52ddb15ee2b"
     },
     "meta-ticket-paketresa.csv": {
-      "sha256": "7075f7a8d10a3112ce33272c1b90f2924b874b02ad7b21fa1492767fdfb9c51b"
+      "sha256": "f17a364e570ce803664d4334d090a4896af091b43470e839381ab004c5c4cd27"
     }
   },
   "lastRun": {
-    "checkedAt": "2026-12-19T00:54:31.650Z",
-    "event": "schedule",
-    "requestedMode": null,
-    "mode": "guard",
+    "checkedAt": "2026-12-19T06:24:18.625Z",
+    "event": "workflow_dispatch",
+    "requestedMode": "auto",
+    "mode": "refresh",
     "result": "success",
-    "url": "https://github.com/inthujan/ticket-meta-feed/actions/runs/50421446884"
+    "url": "https://github.com/inthujan/ticket-meta-feed/actions/runs/50453419960"
   }
 }
