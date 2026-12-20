@@ -1,10 +1,10 @@
 {
-  "publishedAt": "2026-12-19T06:24:17.154Z",
-  "sourceGeneratedAt": "2026-12-19T06:17:32.751Z",
-  "priceValidUntil": "2026-12-20T06:17:32.751Z",
+  "publishedAt": "2026-12-20T06:25:07.626Z",
+  "sourceGeneratedAt": "2026-12-20T06:17:32.323Z",
+  "priceValidUntil": "2026-12-21T06:17:32.323Z",
   "reason": "fresh",
-  "activeCount": 723,
-  "archivedCount": 6791,
+  "activeCount": 719,
+  "archivedCount": 7516,
   "metaImportVerified": false,
   "inventoryMode": true,
   "coverage": [
@@ -12,59 +12,64 @@
       "segmentId": "alla",
       "duration": "all",
       "pages": 64,
-      "rawCount": 632,
-      "uniqueCount": 632,
-      "duplicates": 0,
-      "complete": true,
-      "terminalPageCount": 2
-    },
-    {
-      "segmentId": "kortresa",
-      "duration": "2-6",
-      "pages": 40,
-      "rawCount": 397,
-      "uniqueCount": 397,
+      "rawCount": 637,
+      "uniqueCount": 637,
       "duplicates": 0,
       "complete": true,
       "terminalPageCount": 7
     },
     {
+      "segmentId": "kortresa",
+      "duration": "2-6",
+      "pages": 40,
+      "rawCount": 395,
+      "uniqueCount": 395,
+      "duplicates": 0,
+      "complete": true,
+      "terminalPageCount": 5
+    },
+    {
       "segmentId": "paketresa",
       "duration": "6-17",
       "pages": 34,
-      "rawCount": 334,
-      "uniqueCount": 334,
+      "rawCount": 337,
+      "uniqueCount": 337,
       "duplicates": 0,
       "complete": true,
-      "terminalPageCount": 4
+      "terminalPageCount": 7
     }
   ],
-  "hotelCount": 632,
-  "imageUnavailableCount": 1,
+  "hotelCount": 637,
+  "imageUnavailableCount": 2,
   "warnings": [
     {
-      "id": "ticket_offer_25883623453",
+      "id": "ticket_offer_25891044221",
       "name": "Hotel Best Jacaranda – Playa de Fanabé, Teneriffa, Kanarieöarna, Spanien",
       "reason": "Ingen godkänd bild i hotellets publika bildgalleri (11 adresser kontrollerade)."
+    },
+    {
+      "id": "ticket_offer_25891044912",
+      "name": "Sol Puerto de la Cruz Tenerife – Puerto de la Cruz, Teneriffa, Kanarieöarna, Spanien",
+      "reason": "Ingen godkänd bild i hotellets publika bildgalleri (10 adresser kontrollerade)."
     }
   ],
   "files": {
     "meta-destinations.csv": {
-      "sha256": "f7a5dcc79501ee3960dfb7ff39ca97ca017368d46a46b4361b6b4933671c2694"
+      "sha256": "92a6474836dc04249eba589fbe4ba6f930b3f9fe845f8bf4d1451ed7a2d902fb"
     },
     "meta-ticket-kortresa.csv": {
-      "sha256": "8a4faa89b3283063678a8254c7e42c14466e4c35c320c206ae57e52ddb15ee2b"
+      "sha256": "e4d8fee78bcfb07b4341bb4a0d9c65b103de354a0ccdae9cc4f20421fdf82e6c"
     },
     "meta-ticket-paketresa.csv": {
-      "sha256": "f17a364e570ce803664d4334d090a4896af091b43470e839381ab004c5c4cd27"
+      "sha256": "affe247a94f4e04024583472d22d2054ae5ad44d654e25e7e69a3a88d17afe56"
     }
   },
   "lastRun": {
-    "checkedAt": "2026-12-20T05:40:23.837Z",
-    "event": "schedule",
-    "requestedMode": null,
-    "mode": "guard",
+    "checkedAt": "2026-12-20T06:25:08.913Z",
+    "event": "workflow_dispatch",
+    "requestedMode": "auto",
+    "mode": "refresh",
     "result": "success",
-    "url": "https://github.com/inthujan/ticket-meta-feed/actions/runs/50587082828"
+    "url": "https://github.com/inthujan/ticket-meta-feed/actions/runs/50590259687"
   }
 }
