@@ -1,75 +1,70 @@
 {
-  "publishedAt": "2026-12-21T06:24:43.055Z",
-  "sourceGeneratedAt": "2026-12-21T06:17:35.190Z",
-  "priceValidUntil": "2026-12-22T06:17:35.190Z",
+  "publishedAt": "2026-12-22T06:23:11.725Z",
+  "sourceGeneratedAt": "2026-12-22T06:17:33.150Z",
+  "priceValidUntil": "2026-12-23T06:17:33.150Z",
   "reason": "fresh",
-  "activeCount": 718,
-  "archivedCount": 8237,
+  "activeCount": 722,
+  "archivedCount": 8956,
   "metaImportVerified": false,
   "inventoryMode": true,
   "coverage": [
     {
       "segmentId": "alla",
       "duration": "all",
-      "pages": 64,
-      "rawCount": 632,
-      "uniqueCount": 632,
+      "pages": 63,
+      "rawCount": 620,
+      "uniqueCount": 620,
       "duplicates": 0,
       "complete": true,
-      "terminalPageCount": 2
+      "terminalPageCount": 0
     },
     {
       "segmentId": "kortresa",
       "duration": "2-6",
-      "pages": 40,
-      "rawCount": 392,
-      "uniqueCount": 392,
+      "pages": 41,
+      "rawCount": 403,
+      "uniqueCount": 403,
       "duplicates": 0,
       "complete": true,
-      "terminalPageCount": 2
+      "terminalPageCount": 3
     },
     {
       "segmentId": "paketresa",
       "duration": "6-17",
-      "pages": 35,
-      "rawCount": 340,
-      "uniqueCount": 340,
+      "pages": 34,
+      "rawCount": 332,
+      "uniqueCount": 332,
       "duplicates": 0,
       "complete": true,
-      "terminalPageCount": 0
+      "terminalPageCount": 2
     }
   ],
-  "hotelCount": 632,
-  "imageUnavailableCount": 2,
+  "hotelCount": 620,
+  "imageUnavailableCount": 1,
   "warnings": [
     {
-      "id": "ticket_offer_25897908507",
+      "id": "ticket_offer_25904492338",
       "name": "Hotel Best Jacaranda – Playa de Fanabé, Teneriffa, Kanarieöarna, Spanien",
       "reason": "Ingen godkänd bild i hotellets publika bildgalleri (11 adresser kontrollerade)."
-    },
-    {
-      "id": "ticket_offer_25897900436",
-      "name": "Sol Puerto de la Cruz Tenerife – Puerto de la Cruz, Teneriffa, Kanarieöarna, Spanien",
-      "reason": "Ingen godkänd bild i hotellets publika bildgalleri (10 adresser kontrollerade)."
     }
   ],
   "files": {
     "meta-destinations.csv": {
-      "sha256": "27e53825e8d01f43ec05b42e0117a3f13903930d8678b75e00878d337fd3ce92"
+      "sha256": "5d457c1efbc42d1a055b71ca5e243f0dbd4f6e14d36b766eaeddbf2aaad39840"
     },
     "meta-ticket-kortresa.csv": {
-      "sha256": "e0b9513bb6bf17cac7d629d04b25b7d32b4fbae068424fed740e16e56a6a601f"
+      "sha256": "f8b94d33430e50c80ec4b1dc3723b35142a77af55dd90cd72a4c2f87be9d2dcc"
     },
     "meta-ticket-paketresa.csv": {
-      "sha256": "a7ba0567ce53db71bb7def3f95be0bff36140f88416da1ef1ff47fd5b3852966"
+      "sha256": "f46ec886d559fdec3fbab05920c2a0990631ce39140938b1a6c5f284a9ccc747"
     }
   },
   "lastRun": {
-    "checkedAt": "2026-12-22T04:16:11.563Z",
-    "event": "schedule",
-    "requestedMode": null,
-    "mode": "guard",
+    "checkedAt": "2026-12-22T06:23:13.138Z",
+    "event": "workflow_dispatch",
+    "requestedMode": "auto",
+    "mode": "refresh",
     "result": "success",
-    "url": "https://github.com/inthujan/ticket-meta-feed/actions/runs/50970437547"
+    "url": "https://github.com/inthujan/ticket-meta-feed/actions/runs/50988746934"
   }
 }
