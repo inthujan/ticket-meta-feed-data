@@ -1,10 +1,10 @@
 {
-  "publishedAt": "2026-12-22T06:23:11.725Z",
-  "sourceGeneratedAt": "2026-12-22T06:17:33.150Z",
-  "priceValidUntil": "2026-12-23T06:17:33.150Z",
+  "publishedAt": "2026-12-23T06:23:32.088Z",
+  "sourceGeneratedAt": "2026-12-23T06:17:32.841Z",
+  "priceValidUntil": "2026-12-24T06:17:32.841Z",
   "reason": "fresh",
-  "activeCount": 722,
-  "archivedCount": 8956,
+  "activeCount": 719,
+  "archivedCount": 9679,
   "metaImportVerified": false,
   "inventoryMode": true,
   "coverage": [
@@ -12,59 +12,59 @@
       "segmentId": "alla",
       "duration": "all",
       "pages": 63,
-      "rawCount": 620,
-      "uniqueCount": 620,
+      "rawCount": 625,
+      "uniqueCount": 625,
       "duplicates": 0,
       "complete": true,
-      "terminalPageCount": 0
+      "terminalPageCount": 5
     },
     {
       "segmentId": "kortresa",
       "duration": "2-6",
       "pages": 41,
-      "rawCount": 403,
-      "uniqueCount": 403,
+      "rawCount": 408,
+      "uniqueCount": 408,
       "duplicates": 0,
       "complete": true,
-      "terminalPageCount": 3
+      "terminalPageCount": 8
     },
     {
       "segmentId": "paketresa",
       "duration": "6-17",
-      "pages": 34,
-      "rawCount": 332,
-      "uniqueCount": 332,
+      "pages": 33,
+      "rawCount": 327,
+      "uniqueCount": 327,
       "duplicates": 0,
       "complete": true,
-      "terminalPageCount": 2
+      "terminalPageCount": 7
     }
   ],
-  "hotelCount": 620,
+  "hotelCount": 625,
   "imageUnavailableCount": 1,
   "warnings": [
     {
-      "id": "ticket_offer_25904492338",
+      "id": "ticket_offer_25910643718",
       "name": "Hotel Best Jacaranda – Playa de Fanabé, Teneriffa, Kanarieöarna, Spanien",
       "reason": "Ingen godkänd bild i hotellets publika bildgalleri (11 adresser kontrollerade)."
     }
   ],
   "files": {
     "meta-destinations.csv": {
-      "sha256": "5d457c1efbc42d1a055b71ca5e243f0dbd4f6e14d36b766eaeddbf2aaad39840"
+      "sha256": "9c9cf7ddf8841a1fb970414a0f0f710fd3d0bee1af5ff2ccfe5fcfde2e05624e"
     },
     "meta-ticket-kortresa.csv": {
-      "sha256": "f8b94d33430e50c80ec4b1dc3723b35142a77af55dd90cd72a4c2f87be9d2dcc"
+      "sha256": "21093805e896c5a8092bcb5d8dfae9cbb052a9bd0caac388bb27a1858b41578e"
     },
     "meta-ticket-paketresa.csv": {
-      "sha256": "f46ec886d559fdec3fbab05920c2a0990631ce39140938b1a6c5f284a9ccc747"
+      "sha256": "d0f7af57af232f7a6f51cac6ce7d72f36f8a3c1948f37da501808cb74e59353a"
     }
   },
   "lastRun": {
-    "checkedAt": "2026-12-22T23:58:06.123Z",
-    "event": "schedule",
-    "requestedMode": null,
-    "mode": "guard",
+    "checkedAt": "2026-12-23T06:23:33.597Z",
+    "event": "workflow_dispatch",
+    "requestedMode": "auto",
+    "mode": "refresh",
     "result": "success",
-    "url": "https://github.com/inthujan/ticket-meta-feed/actions/runs/51203022812"
+    "url": "https://github.com/inthujan/ticket-meta-feed/actions/runs/51264236571"
   }
 }
