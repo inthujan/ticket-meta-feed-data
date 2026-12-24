@@ -1,29 +1,29 @@
 {
-  "publishedAt": "2026-12-23T06:23:32.088Z",
-  "sourceGeneratedAt": "2026-12-23T06:17:32.841Z",
-  "priceValidUntil": "2026-12-24T06:17:32.841Z",
+  "publishedAt": "2026-12-24T06:34:20.282Z",
+  "sourceGeneratedAt": "2026-12-24T06:17:36.315Z",
+  "priceValidUntil": "2026-12-25T06:17:36.315Z",
   "reason": "fresh",
-  "activeCount": 719,
-  "archivedCount": 9679,
+  "activeCount": 784,
+  "archivedCount": 10401,
   "metaImportVerified": false,
   "inventoryMode": true,
   "coverage": [
     {
       "segmentId": "alla",
       "duration": "all",
-      "pages": 63,
-      "rawCount": 625,
-      "uniqueCount": 625,
+      "pages": 69,
+      "rawCount": 682,
+      "uniqueCount": 682,
       "duplicates": 0,
       "complete": true,
-      "terminalPageCount": 5
+      "terminalPageCount": 2
     },
     {
       "segmentId": "kortresa",
       "duration": "2-6",
-      "pages": 41,
-      "rawCount": 408,
-      "uniqueCount": 408,
+      "pages": 49,
+      "rawCount": 488,
+      "uniqueCount": 488,
       "duplicates": 0,
       "complete": true,
       "terminalPageCount": 8
@@ -31,40 +31,50 @@
     {
       "segmentId": "paketresa",
       "duration": "6-17",
-      "pages": 33,
-      "rawCount": 327,
-      "uniqueCount": 327,
+      "pages": 32,
+      "rawCount": 316,
+      "uniqueCount": 316,
       "duplicates": 0,
       "complete": true,
-      "terminalPageCount": 7
+      "terminalPageCount": 6
     }
   ],
-  "hotelCount": 625,
-  "imageUnavailableCount": 1,
+  "hotelCount": 682,
+  "imageUnavailableCount": 3,
   "warnings": [
     {
-      "id": "ticket_offer_25910643718",
-      "name": "Hotel Best Jacaranda – Playa de Fanabé, Teneriffa, Kanarieöarna, Spanien",
-      "reason": "Ingen godkänd bild i hotellets publika bildgalleri (11 adresser kontrollerade)."
+      "id": "ticket_offer_25918673992",
+      "name": "Occidental Fuengirola – Fuengirola, Costa Del Sol, Spanien",
+      "reason": "Ingen godkänd bild i hotellets publika bildgalleri (10 adresser kontrollerade)."
+    },
+    {
+      "id": "ticket_offer_25918668563",
+      "name": "Sol Puerto de la Cruz Tenerife – Puerto de la Cruz, Teneriffa, Kanarieöarna, Spanien",
+      "reason": "Ingen godkänd bild i hotellets publika bildgalleri (10 adresser kontrollerade)."
+    },
+    {
+      "id": "ticket_offer_25918694007",
+      "name": "Lemon & Soul Las Palmas – Las Palmas, Gran Canaria, Kanarieöarna, Spanien",
+      "reason": "Ingen godkänd bild i hotellets publika bildgalleri (20 adresser kontrollerade)."
     }
   ],
   "files": {
     "meta-destinations.csv": {
-      "sha256": "9c9cf7ddf8841a1fb970414a0f0f710fd3d0bee1af5ff2ccfe5fcfde2e05624e"
+      "sha256": "f975f15e1f4dfcf216dea8610666580db0c3ea9775cb44258e7732d69fb4ab41"
     },
     "meta-ticket-kortresa.csv": {
-      "sha256": "21093805e896c5a8092bcb5d8dfae9cbb052a9bd0caac388bb27a1858b41578e"
+      "sha256": "6ffc50d2df0f8993d0390723e8ee720eec617514c5009389817630dd15faf1d4"
     },
     "meta-ticket-paketresa.csv": {
-      "sha256": "d0f7af57af232f7a6f51cac6ce7d72f36f8a3c1948f37da501808cb74e59353a"
+      "sha256": "4c6f85d28cb018b31149d46555b406a55f32eace3ffe9fcc4df222d52ea46f69"
     }
   },
   "lastRun": {
-    "checkedAt": "2026-12-24T00:51:13.038Z",
-    "event": "schedule",
-    "requestedMode": null,
-    "mode": "guard",
+    "checkedAt": "2026-12-24T06:34:21.840Z",
+    "event": "workflow_dispatch",
+    "requestedMode": "auto",
+    "mode": "refresh",
     "result": "success",
-    "url": "https://github.com/inthujan/ticket-meta-feed/actions/runs/51476814908"
+    "url": "https://github.com/inthujan/ticket-meta-feed/actions/runs/51525135442"
   }
 }
