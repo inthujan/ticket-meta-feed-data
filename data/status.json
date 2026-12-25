@@ -1,80 +1,80 @@
 {
-  "publishedAt": "2026-12-24T06:34:20.282Z",
-  "sourceGeneratedAt": "2026-12-24T06:17:36.315Z",
-  "priceValidUntil": "2026-12-25T06:17:36.315Z",
+  "publishedAt": "2026-12-25T06:28:31.715Z",
+  "sourceGeneratedAt": "2026-12-25T06:17:32.418Z",
+  "priceValidUntil": "2026-12-26T06:17:32.418Z",
   "reason": "fresh",
-  "activeCount": 784,
-  "archivedCount": 10401,
+  "activeCount": 766,
+  "archivedCount": 11188,
   "metaImportVerified": false,
   "inventoryMode": true,
   "coverage": [
     {
       "segmentId": "alla",
       "duration": "all",
-      "pages": 69,
-      "rawCount": 682,
-      "uniqueCount": 682,
+      "pages": 67,
+      "rawCount": 660,
+      "uniqueCount": 660,
       "duplicates": 0,
       "complete": true,
-      "terminalPageCount": 2
+      "terminalPageCount": 0
     },
     {
       "segmentId": "kortresa",
       "duration": "2-6",
       "pages": 49,
-      "rawCount": 488,
-      "uniqueCount": 488,
+      "rawCount": 482,
+      "uniqueCount": 482,
       "duplicates": 0,
       "complete": true,
-      "terminalPageCount": 8
+      "terminalPageCount": 2
     },
     {
       "segmentId": "paketresa",
       "duration": "6-17",
-      "pages": 32,
-      "rawCount": 316,
-      "uniqueCount": 316,
+      "pages": 30,
+      "rawCount": 298,
+      "uniqueCount": 298,
       "duplicates": 0,
       "complete": true,
-      "terminalPageCount": 6
+      "terminalPageCount": 8
     }
   ],
-  "hotelCount": 682,
+  "hotelCount": 660,
   "imageUnavailableCount": 3,
   "warnings": [
     {
-      "id": "ticket_offer_25918673992",
+      "id": "ticket_offer_25925883121",
       "name": "Occidental Fuengirola – Fuengirola, Costa Del Sol, Spanien",
       "reason": "Ingen godkänd bild i hotellets publika bildgalleri (10 adresser kontrollerade)."
     },
     {
-      "id": "ticket_offer_25918668563",
+      "id": "ticket_offer_25925880457",
       "name": "Sol Puerto de la Cruz Tenerife – Puerto de la Cruz, Teneriffa, Kanarieöarna, Spanien",
       "reason": "Ingen godkänd bild i hotellets publika bildgalleri (10 adresser kontrollerade)."
     },
     {
-      "id": "ticket_offer_25918694007",
-      "name": "Lemon & Soul Las Palmas – Las Palmas, Gran Canaria, Kanarieöarna, Spanien",
-      "reason": "Ingen godkänd bild i hotellets publika bildgalleri (20 adresser kontrollerade)."
+      "id": "ticket_offer_25925885860",
+      "name": "Occidental Fuengirola – Fuengirola, Costa Del Sol, Spanien",
+      "reason": "Ingen godkänd bild i hotellets publika bildgalleri (10 adresser kontrollerade)."
     }
   ],
   "files": {
     "meta-destinations.csv": {
-      "sha256": "f975f15e1f4dfcf216dea8610666580db0c3ea9775cb44258e7732d69fb4ab41"
+      "sha256": "63dd5fc35bab9657258cc7a5473c652ccaaa2484a80b178a63b5206f3746ee38"
     },
     "meta-ticket-kortresa.csv": {
-      "sha256": "6ffc50d2df0f8993d0390723e8ee720eec617514c5009389817630dd15faf1d4"
+      "sha256": "08d05a339825689e51441ed84e88854d1b9c6e465284093eeb4e8bc38b87b11f"
     },
     "meta-ticket-paketresa.csv": {
-      "sha256": "4c6f85d28cb018b31149d46555b406a55f32eace3ffe9fcc4df222d52ea46f69"
+      "sha256": "c3ca5ce32c61815aacd76209e442110e73d25ac2b581de79b8a330a1a318158a"
     }
   },
   "lastRun": {
-    "checkedAt": "2026-12-25T01:51:31.452Z",
-    "event": "schedule",
-    "requestedMode": null,
-    "mode": "guard",
+    "checkedAt": "2026-12-25T06:28:33.805Z",
+    "event": "workflow_dispatch",
+    "requestedMode": "auto",
+    "mode": "refresh",
     "result": "success",
-    "url": "https://github.com/inthujan/ticket-meta-feed/actions/runs/51704740071"
+    "url": "https://github.com/inthujan/ticket-meta-feed/actions/runs/51738204538"
   }
 }
