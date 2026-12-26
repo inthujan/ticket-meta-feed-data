@@ -1,80 +1,80 @@
 {
-  "publishedAt": "2026-12-25T06:28:31.715Z",
-  "sourceGeneratedAt": "2026-12-25T06:17:32.418Z",
-  "priceValidUntil": "2026-12-26T06:17:32.418Z",
+  "publishedAt": "2026-12-26T06:26:58.041Z",
+  "sourceGeneratedAt": "2026-12-26T06:17:33.049Z",
+  "priceValidUntil": "2026-12-27T06:17:33.049Z",
   "reason": "fresh",
-  "activeCount": 766,
-  "archivedCount": 11188,
+  "activeCount": 737,
+  "archivedCount": 11957,
   "metaImportVerified": false,
   "inventoryMode": true,
   "coverage": [
     {
       "segmentId": "alla",
       "duration": "all",
-      "pages": 67,
-      "rawCount": 660,
-      "uniqueCount": 660,
+      "pages": 64,
+      "rawCount": 637,
+      "uniqueCount": 637,
       "duplicates": 0,
       "complete": true,
-      "terminalPageCount": 0
+      "terminalPageCount": 7
     },
     {
       "segmentId": "kortresa",
       "duration": "2-6",
-      "pages": 49,
-      "rawCount": 482,
-      "uniqueCount": 482,
+      "pages": 47,
+      "rawCount": 468,
+      "uniqueCount": 468,
       "duplicates": 0,
       "complete": true,
-      "terminalPageCount": 2
+      "terminalPageCount": 8
     },
     {
       "segmentId": "paketresa",
       "duration": "6-17",
-      "pages": 30,
-      "rawCount": 298,
-      "uniqueCount": 298,
+      "pages": 29,
+      "rawCount": 286,
+      "uniqueCount": 286,
       "duplicates": 0,
       "complete": true,
-      "terminalPageCount": 8
+      "terminalPageCount": 6
     }
   ],
-  "hotelCount": 660,
+  "hotelCount": 637,
   "imageUnavailableCount": 3,
   "warnings": [
     {
-      "id": "ticket_offer_25925883121",
-      "name": "Occidental Fuengirola – Fuengirola, Costa Del Sol, Spanien",
+      "id": "ticket_offer_25932841414",
+      "name": "Nice Excelsior Centre Gare – Nice, Franska Rivieran, Frankrike",
+      "reason": "Ingen godkänd bild i hotellets publika bildgalleri (11 adresser kontrollerade)."
+    },
+    {
+      "id": "ticket_offer_25932844523",
+      "name": "The Grafton Arms Pub and Rooms – Centrala London, London, England",
       "reason": "Ingen godkänd bild i hotellets publika bildgalleri (10 adresser kontrollerade)."
     },
     {
-      "id": "ticket_offer_25925880457",
-      "name": "Sol Puerto de la Cruz Tenerife – Puerto de la Cruz, Teneriffa, Kanarieöarna, Spanien",
-      "reason": "Ingen godkänd bild i hotellets publika bildgalleri (10 adresser kontrollerade)."
-    },
-    {
-      "id": "ticket_offer_25925885860",
-      "name": "Occidental Fuengirola – Fuengirola, Costa Del Sol, Spanien",
-      "reason": "Ingen godkänd bild i hotellets publika bildgalleri (10 adresser kontrollerade)."
+      "id": "ticket_offer_25932864130",
+      "name": "Lemon & Soul Las Palmas – Las Palmas, Gran Canaria, Kanarieöarna, Spanien",
+      "reason": "Ingen godkänd bild i hotellets publika bildgalleri (20 adresser kontrollerade)."
     }
   ],
   "files": {
     "meta-destinations.csv": {
-      "sha256": "63dd5fc35bab9657258cc7a5473c652ccaaa2484a80b178a63b5206f3746ee38"
+      "sha256": "5ca4d5555d1d837ddac07dff118376dbbc9751a156e9379785e11f8122fea86b"
     },
     "meta-ticket-kortresa.csv": {
-      "sha256": "08d05a339825689e51441ed84e88854d1b9c6e465284093eeb4e8bc38b87b11f"
+      "sha256": "db43d10344017f3a54c9fdde452fe805f26dd9276ba88bf08080ca725a32fe48"
     },
     "meta-ticket-paketresa.csv": {
-      "sha256": "c3ca5ce32c61815aacd76209e442110e73d25ac2b581de79b8a330a1a318158a"
+      "sha256": "39d4b58d59e6e15e5334ba215016a68544e3eac20c1f8ae77efe66b3498be044"
     }
   },
   "lastRun": {
-    "checkedAt": "2026-12-26T02:39:02.179Z",
-    "event": "schedule",
-    "requestedMode": null,
-    "mode": "guard",
+    "checkedAt": "2026-12-26T06:26:59.714Z",
+    "event": "workflow_dispatch",
+    "requestedMode": "auto",
+    "mode": "refresh",
     "result": "success",
-    "url": "https://github.com/inthujan/ticket-meta-feed/actions/runs/51885151626"
+    "url": "https://github.com/inthujan/ticket-meta-feed/actions/runs/51908085241"
   }
 }
