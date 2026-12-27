@@ -1,10 +1,10 @@
 {
-  "publishedAt": "2026-12-26T06:26:58.041Z",
-  "sourceGeneratedAt": "2026-12-26T06:17:33.049Z",
-  "priceValidUntil": "2026-12-27T06:17:33.049Z",
+  "publishedAt": "2026-12-27T06:27:00.482Z",
+  "sourceGeneratedAt": "2026-12-27T06:17:29.886Z",
+  "priceValidUntil": "2026-12-28T06:17:29.886Z",
   "reason": "fresh",
-  "activeCount": 737,
-  "archivedCount": 11957,
+  "activeCount": 751,
+  "archivedCount": 12685,
   "metaImportVerified": false,
   "inventoryMode": true,
   "coverage": [
@@ -12,69 +12,59 @@
       "segmentId": "alla",
       "duration": "all",
       "pages": 64,
-      "rawCount": 637,
-      "uniqueCount": 637,
+      "rawCount": 639,
+      "uniqueCount": 639,
       "duplicates": 0,
       "complete": true,
-      "terminalPageCount": 7
+      "terminalPageCount": 9
     },
     {
       "segmentId": "kortresa",
       "duration": "2-6",
       "pages": 47,
-      "rawCount": 468,
-      "uniqueCount": 468,
-      "duplicates": 0,
+      "rawCount": 464,
+      "uniqueCount": 463,
+      "duplicates": 1,
       "complete": true,
-      "terminalPageCount": 8
+      "terminalPageCount": 4
     },
     {
       "segmentId": "paketresa",
       "duration": "6-17",
-      "pages": 29,
-      "rawCount": 286,
-      "uniqueCount": 286,
+      "pages": 30,
+      "rawCount": 296,
+      "uniqueCount": 296,
       "duplicates": 0,
       "complete": true,
       "terminalPageCount": 6
     }
   ],
-  "hotelCount": 637,
-  "imageUnavailableCount": 3,
+  "hotelCount": 641,
+  "imageUnavailableCount": 1,
   "warnings": [
     {
-      "id": "ticket_offer_25932841414",
+      "id": "ticket_offer_25939883764",
       "name": "Nice Excelsior Centre Gare – Nice, Franska Rivieran, Frankrike",
       "reason": "Ingen godkänd bild i hotellets publika bildgalleri (11 adresser kontrollerade)."
-    },
-    {
-      "id": "ticket_offer_25932844523",
-      "name": "The Grafton Arms Pub and Rooms – Centrala London, London, England",
-      "reason": "Ingen godkänd bild i hotellets publika bildgalleri (10 adresser kontrollerade)."
-    },
-    {
-      "id": "ticket_offer_25932864130",
-      "name": "Lemon & Soul Las Palmas – Las Palmas, Gran Canaria, Kanarieöarna, Spanien",
-      "reason": "Ingen godkänd bild i hotellets publika bildgalleri (20 adresser kontrollerade)."
     }
   ],
   "files": {
     "meta-destinations.csv": {
-      "sha256": "5ca4d5555d1d837ddac07dff118376dbbc9751a156e9379785e11f8122fea86b"
+      "sha256": "8000864c8660c120dc0201fb5b364794778bdde5d9e2baaa65c54ac63e887cc4"
     },
     "meta-ticket-kortresa.csv": {
-      "sha256": "db43d10344017f3a54c9fdde452fe805f26dd9276ba88bf08080ca725a32fe48"
+      "sha256": "ea4b2516abdac612e665705106f9c7276601b9bb848bc0d25dd09b19cd19ffcd"
     },
     "meta-ticket-paketresa.csv": {
-      "sha256": "39d4b58d59e6e15e5334ba215016a68544e3eac20c1f8ae77efe66b3498be044"
+      "sha256": "bc08cd698ca5902a8d708e90c3dd0973e85394a4cbe0da0c2d4111b856dcd4ca"
     }
   },
   "lastRun": {
-    "checkedAt": "2026-12-27T00:05:39.695Z",
-    "event": "schedule",
-    "requestedMode": null,
-    "mode": "guard",
+    "checkedAt": "2026-12-27T06:27:01.950Z",
+    "event": "workflow_dispatch",
+    "requestedMode": "auto",
+    "mode": "refresh",
     "result": "success",
-    "url": "https://github.com/inthujan/ticket-meta-feed/actions/runs/52029053676"
+    "url": "https://github.com/inthujan/ticket-meta-feed/actions/runs/52067763247"
   }
 }
