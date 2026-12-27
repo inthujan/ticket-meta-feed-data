@@ -60,11 +60,11 @@
     }
   },
   "lastRun": {
-    "checkedAt": "2026-12-27T13:59:49.362Z",
+    "checkedAt": "2026-12-27T19:10:35.752Z",
     "event": "schedule",
     "requestedMode": null,
     "mode": "guard",
     "result": "success",
-    "url": "https://github.com/inthujan/ticket-meta-feed/actions/runs/52119285159"
+    "url": "https://github.com/inthujan/ticket-meta-feed/actions/runs/52157584446"
   }
 }
