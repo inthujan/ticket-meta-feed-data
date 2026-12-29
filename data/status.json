@@ -1,70 +1,70 @@
 {
-  "publishedAt": "2026-12-28T06:23:55.786Z",
-  "sourceGeneratedAt": "2026-12-28T06:17:34.007Z",
-  "priceValidUntil": "2026-12-29T06:17:34.007Z",
+  "publishedAt": "2026-12-29T06:24:03.323Z",
+  "sourceGeneratedAt": "2026-12-29T06:17:35.138Z",
+  "priceValidUntil": "2026-12-30T06:17:35.138Z",
   "reason": "fresh",
-  "activeCount": 729,
-  "archivedCount": 13437,
+  "activeCount": 708,
+  "archivedCount": 14167,
   "metaImportVerified": false,
   "inventoryMode": true,
   "coverage": [
     {
       "segmentId": "alla",
       "duration": "all",
-      "pages": 64,
-      "rawCount": 633,
-      "uniqueCount": 633,
+      "pages": 62,
+      "rawCount": 615,
+      "uniqueCount": 615,
       "duplicates": 0,
       "complete": true,
-      "terminalPageCount": 3
+      "terminalPageCount": 5
     },
     {
       "segmentId": "kortresa",
       "duration": "2-6",
       "pages": 46,
-      "rawCount": 458,
-      "uniqueCount": 458,
+      "rawCount": 452,
+      "uniqueCount": 452,
       "duplicates": 0,
       "complete": true,
-      "terminalPageCount": 8
+      "terminalPageCount": 2
     },
     {
       "segmentId": "paketresa",
       "duration": "6-17",
-      "pages": 29,
-      "rawCount": 283,
-      "uniqueCount": 283,
+      "pages": 28,
+      "rawCount": 271,
+      "uniqueCount": 271,
       "duplicates": 0,
       "complete": true,
-      "terminalPageCount": 3
+      "terminalPageCount": 1
     }
   ],
-  "hotelCount": 633,
+  "hotelCount": 615,
   "imageUnavailableCount": 1,
   "warnings": [
     {
-      "id": "ticket_offer_25947182571",
+      "id": "ticket_offer_25953869611",
       "name": "Nice Excelsior Centre Gare – Nice, Franska Rivieran, Frankrike",
       "reason": "Ingen godkänd bild i hotellets publika bildgalleri (11 adresser kontrollerade)."
     }
   ],
   "files": {
     "meta-destinations.csv": {
-      "sha256": "ad230e5eb789875d8e8fff774b2f7a0565837555e2275bbccce5a01f19810dfc"
+      "sha256": "38b2095cced07b51f463b4779a661980dbd7ed1a3fa272061c8cff82ac0a808d"
     },
     "meta-ticket-kortresa.csv": {
-      "sha256": "c1f23c714506c9fdbae157f6397e9a585e9ab6fc67f246fee34f374fc3f41fe7"
+      "sha256": "b76d363bab87f41915e08457f4a0205967477514191aa0b7377d9b9453438557"
     },
     "meta-ticket-paketresa.csv": {
-      "sha256": "3f08c124c5a6b4c0becaae09e74a99a0f3f461434a02d4d8aa2a2b4a6fe039bf"
+      "sha256": "479b2917bb2df54d8644845f240dd8935df4a9fb7fe7ac0994e3ccdf148bfbd3"
     }
   },
   "lastRun": {
-    "checkedAt": "2026-12-29T04:58:53.688Z",
-    "event": "schedule",
-    "requestedMode": null,
-    "mode": "guard",
+    "checkedAt": "2026-12-29T06:24:05.304Z",
+    "event": "workflow_dispatch",
+    "requestedMode": "auto",
+    "mode": "refresh",
     "result": "success",
-    "url": "https://github.com/inthujan/ticket-meta-feed/actions/runs/52452768322"
+    "url": "https://github.com/inthujan/ticket-meta-feed/actions/runs/52463064574"
   }
 }
