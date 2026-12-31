@@ -1,10 +1,10 @@
 {
-  "publishedAt": "2026-12-30T06:25:06.420Z",
-  "sourceGeneratedAt": "2026-12-30T06:17:35.765Z",
-  "priceValidUntil": "2026-12-31T06:17:35.765Z",
+  "publishedAt": "2026-12-31T06:24:24.810Z",
+  "sourceGeneratedAt": "2026-12-31T06:17:34.178Z",
+  "priceValidUntil": "2027-01-01T06:17:34.178Z",
   "reason": "fresh",
-  "activeCount": 707,
-  "archivedCount": 14876,
+  "activeCount": 722,
+  "archivedCount": 15585,
   "metaImportVerified": false,
   "inventoryMode": true,
   "coverage": [
@@ -12,59 +12,64 @@
       "segmentId": "alla",
       "duration": "all",
       "pages": 62,
-      "rawCount": 612,
-      "uniqueCount": 612,
+      "rawCount": 617,
+      "uniqueCount": 617,
       "duplicates": 0,
       "complete": true,
-      "terminalPageCount": 2
+      "terminalPageCount": 7
     },
     {
       "segmentId": "kortresa",
       "duration": "2-6",
-      "pages": 46,
-      "rawCount": 450,
-      "uniqueCount": 450,
+      "pages": 45,
+      "rawCount": 449,
+      "uniqueCount": 449,
       "duplicates": 0,
       "complete": true,
-      "terminalPageCount": 0
+      "terminalPageCount": 9
     },
     {
       "segmentId": "paketresa",
       "duration": "6-17",
-      "pages": 27,
-      "rawCount": 269,
-      "uniqueCount": 269,
+      "pages": 28,
+      "rawCount": 278,
+      "uniqueCount": 278,
       "duplicates": 0,
       "complete": true,
-      "terminalPageCount": 9
+      "terminalPageCount": 8
     }
   ],
-  "hotelCount": 612,
-  "imageUnavailableCount": 1,
+  "hotelCount": 617,
+  "imageUnavailableCount": 2,
   "warnings": [
     {
-      "id": "ticket_offer_25960241497",
+      "id": "ticket_offer_25968757406",
       "name": "Nice Excelsior Centre Gare – Nice, Franska Rivieran, Frankrike",
       "reason": "Ingen godkänd bild i hotellets publika bildgalleri (11 adresser kontrollerade)."
+    },
+    {
+      "id": "ticket_offer_25968763580",
+      "name": "Lemon & Soul Las Palmas – Las Palmas, Gran Canaria, Kanarieöarna, Spanien",
+      "reason": "Ingen godkänd bild i hotellets publika bildgalleri (20 adresser kontrollerade)."
     }
   ],
   "files": {
     "meta-destinations.csv": {
-      "sha256": "50972734baf512b0acaf08b655b1100f05c9082a240edc12fea4618a78e13dd5"
+      "sha256": "0744a1786c46edf856eb1668effe7fa3aaba6ddfb3f71a83ff879b286142eb52"
     },
     "meta-ticket-kortresa.csv": {
-      "sha256": "f759676ddc259e79b659c5aefc64bb77acf933836c8654b1bccc4948e94aef4c"
+      "sha256": "8ba8261bf5bf0c4f8c9a2558979830b28c925938997b497feb9ce0ff23f7276c"
     },
     "meta-ticket-paketresa.csv": {
-      "sha256": "207499cbd56d90132e65e3370b6017f477038bf4fbb9d70059ac559b701b5cba"
+      "sha256": "5038791c9fbd15250eb52234c5af0c34f34e2ad35fda4a8e4a9d44d5c294e716"
     }
   },
   "lastRun": {
-    "checkedAt": "2026-12-31T00:03:47.045Z",
-    "event": "schedule",
-    "requestedMode": null,
-    "mode": "guard",
+    "checkedAt": "2026-12-31T06:24:26.925Z",
+    "event": "workflow_dispatch",
+    "requestedMode": "auto",
+    "mode": "refresh",
     "result": "success",
-    "url": "https://github.com/inthujan/ticket-meta-feed/actions/runs/52867118859"
+    "url": "https://github.com/inthujan/ticket-meta-feed/actions/runs/52914609601"
   }
 }
