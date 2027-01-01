@@ -1,10 +1,10 @@
 {
-  "publishedAt": "2026-12-31T06:24:24.810Z",
-  "sourceGeneratedAt": "2026-12-31T06:17:34.178Z",
-  "priceValidUntil": "2027-01-01T06:17:34.178Z",
+  "publishedAt": "2027-01-01T06:31:05.266Z",
+  "sourceGeneratedAt": "2027-01-01T06:17:34.027Z",
+  "priceValidUntil": "2027-01-02T06:17:34.027Z",
   "reason": "fresh",
-  "activeCount": 722,
-  "archivedCount": 15585,
+  "activeCount": 724,
+  "archivedCount": 16308,
   "metaImportVerified": false,
   "inventoryMode": true,
   "coverage": [
@@ -12,64 +12,59 @@
       "segmentId": "alla",
       "duration": "all",
       "pages": 62,
-      "rawCount": 617,
-      "uniqueCount": 617,
-      "duplicates": 0,
-      "complete": true,
-      "terminalPageCount": 7
-    },
-    {
-      "segmentId": "kortresa",
-      "duration": "2-6",
-      "pages": 45,
-      "rawCount": 449,
-      "uniqueCount": 449,
+      "rawCount": 619,
+      "uniqueCount": 619,
       "duplicates": 0,
       "complete": true,
       "terminalPageCount": 9
     },
     {
-      "segmentId": "paketresa",
-      "duration": "6-17",
-      "pages": 28,
-      "rawCount": 278,
-      "uniqueCount": 278,
+      "segmentId": "kortresa",
+      "duration": "2-6",
+      "pages": 46,
+      "rawCount": 456,
+      "uniqueCount": 456,
       "duplicates": 0,
       "complete": true,
-      "terminalPageCount": 8
-    }
-  ],
-  "hotelCount": 617,
-  "imageUnavailableCount": 2,
-  "warnings": [
-    {
-      "id": "ticket_offer_25968757406",
-      "name": "Nice Excelsior Centre Gare – Nice, Franska Rivieran, Frankrike",
-      "reason": "Ingen godkänd bild i hotellets publika bildgalleri (11 adresser kontrollerade)."
+      "terminalPageCount": 6
     },
     {
-      "id": "ticket_offer_25968763580",
-      "name": "Lemon & Soul Las Palmas – Las Palmas, Gran Canaria, Kanarieöarna, Spanien",
-      "reason": "Ingen godkänd bild i hotellets publika bildgalleri (20 adresser kontrollerade)."
+      "segmentId": "paketresa",
+      "duration": "6-17",
+      "pages": 29,
+      "rawCount": 280,
+      "uniqueCount": 280,
+      "duplicates": 0,
+      "complete": true,
+      "terminalPageCount": 0
+    }
+  ],
+  "hotelCount": 619,
+  "imageUnavailableCount": 1,
+  "warnings": [
+    {
+      "id": "ticket_offer_25976969553",
+      "name": "Dom Jose Beach Hotel – Quarteira, Algarve, Portugal",
+      "reason": "Ingen godkänd bild i hotellets publika bildgalleri (11 adresser kontrollerade)."
     }
   ],
   "files": {
     "meta-destinations.csv": {
-      "sha256": "0744a1786c46edf856eb1668effe7fa3aaba6ddfb3f71a83ff879b286142eb52"
+      "sha256": "0edea74a19734d04850534c08cdd8decc5e69822741b252d3956b037f0f233e0"
     },
     "meta-ticket-kortresa.csv": {
-      "sha256": "8ba8261bf5bf0c4f8c9a2558979830b28c925938997b497feb9ce0ff23f7276c"
+      "sha256": "c87243867c2eaa8c1e1e0764bbb27c50a02bc377fd96cd7c55702ee747b9577a"
     },
     "meta-ticket-paketresa.csv": {
-      "sha256": "5038791c9fbd15250eb52234c5af0c34f34e2ad35fda4a8e4a9d44d5c294e716"
+      "sha256": "144179d579b50556405af0de49e68e168d99f8e3d5167f079f27cd7471cf3356"
     }
   },
   "lastRun": {
-    "checkedAt": "2027-01-01T03:16:09.148Z",
-    "event": "schedule",
-    "requestedMode": null,
-    "mode": "guard",
+    "checkedAt": "2027-01-01T06:31:07.801Z",
+    "event": "workflow_dispatch",
+    "requestedMode": "auto",
+    "mode": "refresh",
     "result": "success",
-    "url": "https://github.com/inthujan/ticket-meta-feed/actions/runs/53080975144"
+    "url": "https://github.com/inthujan/ticket-meta-feed/actions/runs/53099478277"
   }
 }
