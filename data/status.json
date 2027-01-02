@@ -1,70 +1,70 @@
 {
-  "publishedAt": "2027-01-01T06:31:05.266Z",
-  "sourceGeneratedAt": "2027-01-01T06:17:34.027Z",
-  "priceValidUntil": "2027-01-02T06:17:34.027Z",
+  "publishedAt": "2027-01-02T06:24:50.095Z",
+  "sourceGeneratedAt": "2027-01-02T06:17:28.536Z",
+  "priceValidUntil": "2027-01-03T06:17:28.536Z",
   "reason": "fresh",
-  "activeCount": 724,
-  "archivedCount": 16308,
+  "activeCount": 714,
+  "archivedCount": 17033,
   "metaImportVerified": false,
   "inventoryMode": true,
   "coverage": [
     {
       "segmentId": "alla",
       "duration": "all",
-      "pages": 62,
-      "rawCount": 619,
-      "uniqueCount": 619,
+      "pages": 61,
+      "rawCount": 607,
+      "uniqueCount": 607,
+      "duplicates": 0,
+      "complete": true,
+      "terminalPageCount": 7
+    },
+    {
+      "segmentId": "kortresa",
+      "duration": "2-6",
+      "pages": 45,
+      "rawCount": 449,
+      "uniqueCount": 449,
       "duplicates": 0,
       "complete": true,
       "terminalPageCount": 9
     },
     {
-      "segmentId": "kortresa",
-      "duration": "2-6",
-      "pages": 46,
-      "rawCount": 456,
-      "uniqueCount": 456,
-      "duplicates": 0,
-      "complete": true,
-      "terminalPageCount": 6
-    },
-    {
       "segmentId": "paketresa",
       "duration": "6-17",
-      "pages": 29,
-      "rawCount": 280,
-      "uniqueCount": 280,
+      "pages": 27,
+      "rawCount": 269,
+      "uniqueCount": 269,
       "duplicates": 0,
       "complete": true,
-      "terminalPageCount": 0
+      "terminalPageCount": 9
     }
   ],
-  "hotelCount": 619,
+  "hotelCount": 607,
   "imageUnavailableCount": 1,
   "warnings": [
     {
-      "id": "ticket_offer_25976969553",
-      "name": "Dom Jose Beach Hotel – Quarteira, Algarve, Portugal",
+      "id": "ticket_offer_25984724756",
+      "name": "Nice Excelsior Centre Gare – Nice, Franska Rivieran, Frankrike",
       "reason": "Ingen godkänd bild i hotellets publika bildgalleri (11 adresser kontrollerade)."
     }
   ],
   "files": {
     "meta-destinations.csv": {
-      "sha256": "0edea74a19734d04850534c08cdd8decc5e69822741b252d3956b037f0f233e0"
+      "sha256": "98369377795d6f2479431468cdd43f27b09ecda438851c91fca0830c1a6f4564"
     },
     "meta-ticket-kortresa.csv": {
-      "sha256": "c87243867c2eaa8c1e1e0764bbb27c50a02bc377fd96cd7c55702ee747b9577a"
+      "sha256": "3f1f0a14ef04e0abba0aa2761a3f84c545a3f360ced1430b373f3c4b46f8ba19"
     },
     "meta-ticket-paketresa.csv": {
-      "sha256": "144179d579b50556405af0de49e68e168d99f8e3d5167f079f27cd7471cf3356"
+      "sha256": "f2e6a5fa44e73fdc9e8c529850846d0a421834c672833fc6f0a1d14694f471eb"
     }
   },
   "lastRun": {
-    "checkedAt": "2027-01-02T01:42:12.799Z",
-    "event": "schedule",
-    "requestedMode": null,
-    "mode": "guard",
+    "checkedAt": "2027-01-02T06:24:52.241Z",
+    "event": "workflow_dispatch",
+    "requestedMode": "auto",
+    "mode": "refresh",
     "result": "success",
-    "url": "https://github.com/inthujan/ticket-meta-feed/actions/runs/53231003881"
+    "url": "https://github.com/inthujan/ticket-meta-feed/actions/runs/53259065872"
   }
 }
